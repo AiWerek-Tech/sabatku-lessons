@@ -1,0 +1,50 @@
+{
+  "id": "lesson-02",
+  "title": "DANIEL 2 DAN 7: DASAR-DASAR NUBUAT APOKALIPTIK",
+  "startDate": "2027-01-02",
+  "endDate": "2027-01-08",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "SABAT PETANG",
+      "date": "2027-01-02",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Dua Penglihatan yang Paralel",
+      "date": "2027-01-03",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Binatang Keempat",
+      "date": "2027-01-04",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Tanduk Kecil: Bagian 1",
+      "date": "2027-01-05",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Tanduk Kecil: Bagian 2",
+      "date": "2027-01-06",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Nubuatan Waktu Apokaliptik Pertama",
+      "date": "2027-01-07",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pendalaman",
+      "date": "2027-01-08",
+      "file": "friday.md"
+    }
+  ]
+}

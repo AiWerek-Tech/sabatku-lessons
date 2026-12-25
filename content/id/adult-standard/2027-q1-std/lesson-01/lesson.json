@@ -1,0 +1,50 @@
+{
+  "id": "lesson-01",
+  "title": "MENAFSIRKAN NUBUATAN APOKALIPTIK",
+  "startDate": "2026-12-26",
+  "endDate": "2027-01-01",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "SABAT PETANG",
+      "date": "2026-12-26",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Ikhtisar Sejarah",
+      "date": "2026-12-27",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Metode Penafsiran Yesus",
+      "date": "2026-12-28",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Penafsiran Simbol-Simbol (Dan. 2: 38; Dan. 8: 21; Why. 12: 9; Why. 17: 15)",
+      "date": "2026-12-29",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Pandangan Paulus tentang Nubuatan",
+      "date": "2026-12-30",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Penafsiran yang Berpusat pada Kristus (Luk. 24: 27; Yoh. 5: 39)",
+      "date": "2026-12-31",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pendalaman",
+      "date": "2027-01-01",
+      "file": "friday.md"
+    }
+  ]
+}

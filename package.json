@@ -5,6 +5,9 @@
   "type": "module",
   "description": "Markdown source and static catalog publisher for SabatKu Sabbath School lessons",
   "scripts": {
+    "create:quarter": "node scripts/quarter.mjs",
+    "audit:quarter": "node scripts/quarter.mjs --audit",
+    "export:standard": "node scripts/export-standard.mjs",
     "validate": "node scripts/build-content.mjs --check",
     "build:content": "node scripts/build-content.mjs",
     "audit:aij-translations": "node scripts/audit-alive-in-jesus-translations.mjs",

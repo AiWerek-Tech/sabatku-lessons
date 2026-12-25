@@ -1,0 +1,222 @@
+{
+  "primary/student": {
+    "programId": "alive-in-jesus-pr-pb",
+    "trackId": "primary",
+    "bookRole": "student-guide",
+    "structureType": "weekly-story-with-daily-reading",
+    "dayOrder": [
+      "sunday",
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday",
+      "sabbath"
+    ]
+  },
+  "primary/teacher": {
+    "programId": "alive-in-jesus-pr-pb",
+    "trackId": "primary",
+    "bookRole": "teacher-guide",
+    "structureType": "track-specific-companion-resource",
+    "dayOrder": null
+  },
+  "kindergarten/student": {
+    "programId": "alive-in-jesus-kd-pb",
+    "trackId": "kindergarten",
+    "bookRole": "student-guide",
+    "structureType": "weekly-story-with-daily-reading",
+    "dayOrder": [
+      "sunday",
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday",
+      "sabbath"
+    ]
+  },
+  "kindergarten/teacher": {
+    "programId": "alive-in-jesus-kd-pb",
+    "trackId": "kindergarten",
+    "bookRole": "teacher-guide",
+    "structureType": "weekly-class-program",
+    "dayOrder": null
+  },
+  "beginner/student": {
+    "programId": "alive-in-jesus-bg-pb",
+    "trackId": "beginner",
+    "bookRole": "student-guide",
+    "structureType": "weekly-story-repeated-daily",
+    "dayOrder": null
+  },
+  "beginner/teacher": {
+    "programId": "alive-in-jesus-bg-pb",
+    "trackId": "beginner",
+    "bookRole": "teacher-guide",
+    "structureType": "repeating-quarter-program-with-weekly-variations",
+    "dayOrder": null
+  },
+  "babies/parent": {
+    "programId": "alive-in-jesus-bb-pb",
+    "trackId": "babies",
+    "bookRole": "parent-book",
+    "structureType": "quarterly-repeat-program",
+    "dayOrder": null
+  },
+  "babies/parent-time": {
+    "programId": "alive-in-jesus-bb-pb",
+    "trackId": "babies",
+    "bookRole": "parent-time-handout",
+    "structureType": "weekly-parent-discussion",
+    "dayOrder": null
+  },
+  "babies/teacher": {
+    "programId": "alive-in-jesus-bb-pb",
+    "trackId": "babies",
+    "bookRole": "teacher-guide",
+    "structureType": "quarterly-repeat-program",
+    "dayOrder": null
+  },
+  "adult-supplements": {
+    "schemaVersion": "sabatku-supplements-v1",
+    "audienceCategory": "adult",
+    "editionBindings": [
+      {
+        "programId": "adult-standard",
+        "locale": "id",
+        "unitIdPattern": "{number:02}"
+      },
+      {
+        "programId": "adult-easy-reading",
+        "locale": "id",
+        "unitIdPattern": "lesson-{number:02}"
+      }
+    ],
+    "model": {
+      "schemaVersion": "sabatku-supplement-resources-v1",
+      "resources": [
+        {
+          "key": "sabatku-summary",
+          "audienceCategory": "adult",
+          "programRole": "supplement",
+          "kind": "summary",
+          "appliesToPrograms": [
+            "adult-standard",
+            "adult-easy-reading"
+          ],
+          "source": {
+            "id": "sabatku-editorial",
+            "name": "Tim SabatKu"
+          },
+          "editorialType": "original"
+        },
+        {
+          "key": "teacher-guide",
+          "audienceCategory": "adult",
+          "programRole": "supplement",
+          "kind": "teacher-guide",
+          "appliesToPrograms": [
+            "adult-standard",
+            "adult-easy-reading"
+          ],
+          "source": {
+            "id": "adult-bible-study-guide",
+            "name": "Adult Bible Study Guide"
+          },
+          "editorialType": "translation"
+        },
+        {
+          "key": "hope-outline",
+          "audienceCategory": "adult",
+          "programRole": "supplement",
+          "kind": "discussion-outline",
+          "appliesToPrograms": [
+            "adult-standard",
+            "adult-easy-reading"
+          ],
+          "source": {
+            "id": "hope-sabbath-school",
+            "name": "Hope Sabbath School"
+          },
+          "editorialType": "translation"
+        },
+        {
+          "key": "talking-points-outline",
+          "audienceCategory": "adult",
+          "programRole": "supplement",
+          "kind": "discussion-outline",
+          "appliesToPrograms": [
+            "adult-standard",
+            "adult-easy-reading"
+          ],
+          "source": {
+            "id": "talking-points",
+            "name": "Talking Points"
+          },
+          "editorialType": "translation"
+        }
+      ]
+    }
+  },
+  "cornerstone-supplements": {
+    "schemaVersion": "sabatku-supplements-v1",
+    "audienceCategory": "children-youth",
+    "editionBindings": [
+      {
+        "programId": "cornerstone",
+        "locale": "id",
+        "unitIdPattern": "{number:02}"
+      }
+    ],
+    "model": {
+      "schemaVersion": "sabatku-supplement-resources-v1",
+      "resources": [
+        {
+          "key": "teacher-guide",
+          "audienceCategory": "children-youth",
+          "programRole": "supplement",
+          "kind": "teacher-guide",
+          "appliesToPrograms": [
+            "cornerstone"
+          ],
+          "source": {
+            "id": "cornerstone-connections-teacher-guide",
+            "name": "Cornerstone Connections · Teacher’s Guide"
+          },
+          "editorialType": "translation"
+        }
+      ]
+    }
+  },
+  "powerpoints-supplements": {
+    "schemaVersion": "sabatku-supplements-v1",
+    "audienceCategory": "children-youth",
+    "editionBindings": [
+      {
+        "programId": "powerpoints",
+        "locale": "id",
+        "unitIdPattern": "{number:02}"
+      }
+    ],
+    "model": {
+      "schemaVersion": "sabatku-supplement-resources-v1",
+      "resources": [
+        {
+          "key": "teacher-guide",
+          "audienceCategory": "children-youth",
+          "programRole": "supplement",
+          "kind": "teacher-guide",
+          "appliesToPrograms": [
+            "powerpoints"
+          ],
+          "source": {
+            "id": "junior-powerpoints",
+            "name": "Junior PowerPoints · Teacher’s Guide"
+          },
+          "editorialType": "translation"
+        }
+      ]
+    }
+  }
+}

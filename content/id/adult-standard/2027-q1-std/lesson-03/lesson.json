@@ -1,0 +1,50 @@
+{
+  "id": "lesson-03",
+  "title": "ANAK MANUSIA DAN PENGHAKIMAN TERAKHIR",
+  "startDate": "2027-01-09",
+  "endDate": "2027-01-15",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "SABAT PETANG",
+      "date": "2027-01-09",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Allah Yang Menghakimi",
+      "date": "2027-01-10",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Proses Penghakiman",
+      "date": "2027-01-11",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Penghakiman Telah Tiba",
+      "date": "2027-01-12",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Penghakiman Atas Orang Fasik",
+      "date": "2027-01-13",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Tujuan Penghakiman",
+      "date": "2027-01-14",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pendalaman",
+      "date": "2027-01-15",
+      "file": "friday.md"
+    }
+  ]
+}

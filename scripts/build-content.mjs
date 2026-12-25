@@ -121,133 +121,163 @@ async function main() {
   const assetDirectories = [];
 
   for (const language of languages.filter(entry => entry.isDirectory() && entry.name !== '_template')) {
-    const programRoot = path.join(sourceRoot, language.name, 'adult-easy-reading');
-    let quarterlies = [];
-    try { quarterlies = await readdir(programRoot, { withFileTypes: true }); }
-    catch { continue; }
+    for (const programId of ['adult-easy-reading', 'adult-standard']) {
+      const programRoot = path.join(sourceRoot, language.name, programId);
+      let quarterlies = [];
+      try { quarterlies = await readdir(programRoot, { withFileTypes: true }); }
+      catch { continue; }
 
-    for (const quarterly of quarterlies.filter(entry => entry.isDirectory())) {
-      const editionDir = path.join(programRoot, quarterly.name);
-      const edition = await json(path.join(editionDir, 'edition.json'));
-      assert(edition.id === quarterly.name && idPattern.test(edition.id), `${quarterly.name}: edition id must match its folder and use lowercase kebab-case`);
-      assert(edition.programId === 'adult-easy-reading', `${edition.id}: programId must be adult-easy-reading`);
-      assert(edition.locale === language.name, `${edition.id}: locale must match language folder`);
-      assertDate(edition.startDate, `${edition.id}.startDate`);
-      assertDate(edition.endDate, `${edition.id}.endDate`);
-      assert(edition.title && !edition.title.startsWith('GANTI '), `${edition.id}: replace the title placeholder`);
-      assert(edition.sourceName && edition.attribution && edition.rightsStatement && !/GANTI/.test(`${edition.attribution} ${edition.rightsStatement}`), `${edition.id}: approved source, attribution, and rights statement are required`);
-      if (edition.publicationStatus !== 'published') continue;
-      const introduction = edition.introductionFile ? (await readFile(path.join(editionDir, edition.introductionFile), 'utf8')).trim() : null;
-      const publicationNotes = edition.publicationNotesFile ? (await readFile(path.join(editionDir, edition.publicationNotesFile), 'utf8')).trim() : null;
+      for (const quarterly of quarterlies.filter(entry => entry.isDirectory())) {
+        const editionDir = path.join(programRoot, quarterly.name);
+        const edition = await json(path.join(editionDir, 'edition.json'));
+        assert(edition.id === quarterly.name && idPattern.test(edition.id), `${quarterly.name}: edition id must match its folder and use lowercase kebab-case`);
+        assert(edition.programId === programId, edition.id + ': wrong program');
+        if (programId === 'adult-standard') {
+          if (edition.publicationStatus === 'draft') continue;
+          assert(language.name === 'id' && /^\d{4}-q[1-4]-std$/.test(edition.id), 'Invalid standard edition');
+        }
+        assert(edition.locale === language.name, `${edition.id}: locale must match language folder`);
+        assertDate(edition.startDate, `${edition.id}.startDate`);
+        assertDate(edition.endDate, `${edition.id}.endDate`);
+        assert(edition.title && !edition.title.startsWith('GANTI '), `${edition.id}: replace the title placeholder`);
+        assert(edition.sourceName && edition.attribution && edition.rightsStatement && !/GANTI/.test(`${edition.attribution} ${edition.rightsStatement}`), `${edition.id}: approved source, attribution, and rights statement are required`);
+        if (edition.publicationStatus !== 'published') continue;
+        const introduction = edition.introductionFile ? (await readFile(path.join(editionDir, edition.introductionFile), 'utf8')).trim() : null;
+        const publicationNotes = edition.publicationNotesFile ? (await readFile(path.join(editionDir, edition.publicationNotesFile), 'utf8')).trim() : null;
 
-      const lessonFolders = (await readdir(editionDir, { withFileTypes: true }))
-        .filter(entry => entry.isDirectory() && /^lesson-\d{2}$/.test(entry.name))
-        .sort((a, b) => a.name.localeCompare(b.name));
-      assert(lessonFolders.length > 0, `${edition.id}: no lesson folders found`);
-      const lessons = [];
+        const lessonFolders = (await readdir(editionDir, { withFileTypes: true }))
+          .filter(entry => entry.isDirectory() && /^lesson-\d{2}$/.test(entry.name))
+          .sort((a, b) => a.name.localeCompare(b.name));
+        if (programId === 'adult-standard') {
+          const first = new Date(edition.startDate);
+          const last = new Date(edition.endDate);
+          assert(first.getUTCDay() === 6 && last.getUTCDay() === 5 &&
+            last.getUTCFullYear() + '-q' + (1 + Math.floor(last.getUTCMonth()/3)) + '-std' === edition.id &&
+            last - first === (lessonFolders.length * 7 - 1) * 86400000 &&
+            lessonFolders.length === edition.lessonCount &&
+            (edition.partial === true
+              ? [13,14].includes(edition.plannedLessons) && edition.lessonCount < edition.plannedLessons
+              : [13,14].includes(edition.lessonCount)),
+            edition.id + ': invalid or incomplete quarter');
+        }
+        assert(lessonFolders.length > 0, `${edition.id}: no lesson folders found`);
+        const lessons = [];
 
-      for (const folder of lessonFolders) {
-        const lessonDir = path.join(editionDir, folder.name);
-        const lesson = await json(path.join(lessonDir, 'lesson.json'));
-        assert(lesson.id === folder.name, `${edition.id}/${folder.name}: lesson id must match folder`);
-        assert(lesson.title && !lesson.title.startsWith('GANTI '), `${edition.id}/${folder.name}: replace the title placeholder`);
-        assertDate(lesson.startDate, `${lesson.id}.startDate`);
-        assertDate(lesson.endDate, `${lesson.id}.endDate`);
-        assert(Array.isArray(lesson.readings) && lesson.readings.length === 7, `${edition.id}/${lesson.id}: exactly seven daily readings are required in v1`);
-        assert(lesson.readings.map(reading => reading.key).join(',') === dayOrder.join(','), `${edition.id}/${lesson.id}: readings must be ordered Sabat petang through Jumat`);
-        const lessonStart = Date.parse(`${lesson.startDate}T00:00:00Z`);
-        const readings = [];
-
-        for (const reading of lesson.readings) {
-          assertDate(reading.date, `${lesson.id}/${reading.key}.date`);
-          assert(reading.file === `${reading.key}.md`, `${lesson.id}/${reading.key}: filename must match reading key`);
-          const expectedDate = new Date(lessonStart + dayOrder.indexOf(reading.key) * 86400000).toISOString().slice(0, 10);
-          assert(reading.date === expectedDate, `${lesson.id}/${reading.key}: date must be ${expectedDate}`);
-          const markdown = (await readFile(path.join(lessonDir, reading.file), 'utf8')).trim();
-          assert(markdown.length > 0 && !markdown.includes('GANTI DENGAN'), `${edition.id}/${lesson.id}/${reading.file}: replace the template text`);
-          for (const assetPath of [...markdown.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)].map(match => match[1])) {
-            assert(!path.isAbsolute(assetPath) && !assetPath.split(/[\\/]/).includes('..') || assetPath.startsWith('../../assets/'), `${lesson.id}/${reading.file}: image path must stay inside the edition assets`);
-            const assetName = path.basename(assetPath);
-            try { await readFile(path.join(editionDir, 'assets', assetName)); }
-            catch { throw new Error(`${edition.id}/${lesson.id}/${reading.file}: missing asset ${assetName}`); }
+        for (const folder of lessonFolders) {
+          const lessonDir = path.join(editionDir, folder.name);
+          const lesson = await json(path.join(lessonDir, 'lesson.json'));
+          assert(lesson.id === folder.name, `${edition.id}/${folder.name}: lesson id must match folder`);
+          assert(lesson.title && !lesson.title.startsWith('GANTI '), `${edition.id}/${folder.name}: replace the title placeholder`);
+          assertDate(lesson.startDate, `${lesson.id}.startDate`);
+          assertDate(lesson.endDate, `${lesson.id}.endDate`);
+          assert(Array.isArray(lesson.readings) && lesson.readings.length === 7, `${edition.id}/${lesson.id}: exactly seven daily readings are required in v1`);
+          assert(lesson.readings.map(reading => reading.key).join(',') === dayOrder.join(','), `${edition.id}/${lesson.id}: readings must be ordered Sabat petang through Jumat`);
+          const lessonStart = Date.parse(`${lesson.startDate}T00:00:00Z`);
+          if (programId === 'adult-standard') {
+            assert(lesson.id === 'lesson-' + String(lessons.length + 1).padStart(2,'0') &&
+              lessonStart === Date.parse(edition.startDate) + lessons.length * 7 * 86400000 &&
+              Date.parse(lesson.endDate) === lessonStart + 6 * 86400000 &&
+              lesson.readings.every(r => r.title?.trim() && !r.title.startsWith('GANTI ')),
+              edition.id + '/' + lesson.id + ': check titles, sequence and dates');
           }
-          readings.push({
-            id: `adult-easy-reading:${edition.locale}:${edition.id}:${lesson.id}:${reading.key}`,
-            key: reading.key,
-            title: reading.title,
-            date: reading.date,
-            format: 'text/markdown',
-            content: markdown
-          });
+          const readings = [];
+
+          for (const reading of lesson.readings) {
+            assertDate(reading.date, `${lesson.id}/${reading.key}.date`);
+            assert(reading.file === `${reading.key}.md`, `${lesson.id}/${reading.key}: filename must match reading key`);
+            const expectedDate = new Date(lessonStart + dayOrder.indexOf(reading.key) * 86400000).toISOString().slice(0, 10);
+            assert(reading.date === expectedDate, `${lesson.id}/${reading.key}: date must be ${expectedDate}`);
+            const markdown = (await readFile(path.join(lessonDir, reading.file), 'utf8')).trim();
+            assert(markdown.length > 0 && !markdown.includes('GANTI DENGAN'), `${edition.id}/${lesson.id}/${reading.file}: replace the template text`);
+            for (const assetPath of [...markdown.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)].map(match => match[1])) {
+              assert(!path.isAbsolute(assetPath) && !assetPath.split(/[\\/]/).includes('..') || assetPath.startsWith('../../assets/'), `${lesson.id}/${reading.file}: image path must stay inside the edition assets`);
+              const assetName = path.basename(assetPath);
+              try { await readFile(path.join(editionDir, 'assets', assetName)); }
+              catch { throw new Error(`${edition.id}/${lesson.id}/${reading.file}: missing asset ${assetName}`); }
+            }
+            readings.push({
+              id: `${programId}:${edition.locale}:${edition.id}:${lesson.id}:${reading.key}`,
+              key: reading.key,
+              title: reading.title,
+              date: reading.date,
+              format: 'text/markdown',
+              content: markdown
+            });
+          }
+
+          const lessonOutput = {
+            schemaVersion: 'sabatku-lessons-v1',
+            editionId: edition.id,
+            programId: edition.programId,
+            locale: edition.locale,
+            lesson: { id: lesson.id, title: lesson.title, startDate: lesson.startDate, endDate: lesson.endDate },
+            readings,
+            pdfs: await pdfResources(lesson, editionDir, `${edition.id}/${lesson.id}`)
+          };
+          const supplementaryReadings = [];
+          if (programId === 'adult-standard' && lesson.id === 'lesson-01' && introduction) {
+            supplementaryReadings.push({id:programId+':id:'+edition.id+':lesson-01:introduction',
+              key:'introduction',title:'Pendahuluan',format:'text/markdown',content:introduction});
+          }
+          for (const item of lesson.supplementaryReadings ?? []) {
+            assert(item.key && item.title && item.file, `${edition.id}/${lesson.id}: supplementary reading needs key, title, and file`);
+            const content = (await readFile(path.join(lessonDir, item.file), 'utf8')).trim();
+            assert(content.length > 0 && !content.includes('GANTI DENGAN'), `${edition.id}/${lesson.id}/${item.file}: replace the template text`);
+            supplementaryReadings.push({
+              id: `${programId}:${edition.locale}:${edition.id}:${lesson.id}:${item.key}`,
+              key: item.key,
+              title: item.title,
+              format: 'text/markdown',
+              content
+            });
+          }
+          lessonOutput.supplementaryReadings = supplementaryReadings;
+          const lessonUrl = `editions/${edition.id}/lessons/${lesson.id}/index.json`;
+          lessons.push({ id: lesson.id, title: lesson.title, startDate: lesson.startDate, endDate: lesson.endDate, url: lessonUrl });
+          published.push({ path: lessonUrl, value: lessonOutput });
         }
 
-        const lessonOutput = {
+        const editionUrl = `editions/${edition.id}/index.json`;
+        const editionOutput = {
           schemaVersion: 'sabatku-lessons-v1',
-          editionId: edition.id,
+          id: edition.id,
           programId: edition.programId,
           locale: edition.locale,
-          lesson: { id: lesson.id, title: lesson.title, startDate: lesson.startDate, endDate: lesson.endDate },
-          readings,
-          pdfs: await pdfResources(lesson, editionDir, `${edition.id}/${lesson.id}`)
+          title: edition.title,
+          description: edition.description,
+          ...(edition.partial ? {partial:true, plannedLessons:edition.plannedLessons} : {}),
+          startDate: edition.startDate,
+          endDate: edition.endDate,
+          cover: edition.cover,
+          sourceName: edition.sourceName,
+          attribution: edition.attribution,
+          rightsStatement: edition.rightsStatement,
+          introduction: introduction ? { format: 'text/markdown', content: introduction } : null,
+          publicationNotes: publicationNotes ? { format: 'text/markdown', content: publicationNotes } : null,
+          lessons
         };
-        const supplementaryReadings = [];
-        for (const item of lesson.supplementaryReadings ?? []) {
-          assert(item.key && item.title && item.file, `${edition.id}/${lesson.id}: supplementary reading needs key, title, and file`);
-          const content = (await readFile(path.join(lessonDir, item.file), 'utf8')).trim();
-          assert(content.length > 0 && !content.includes('GANTI DENGAN'), `${edition.id}/${lesson.id}/${item.file}: replace the template text`);
-          supplementaryReadings.push({
-            id: `adult-easy-reading:${edition.locale}:${edition.id}:${lesson.id}:${item.key}`,
-            key: item.key,
-            title: item.title,
-            format: 'text/markdown',
-            content
-          });
-        }
-        lessonOutput.supplementaryReadings = supplementaryReadings;
-        const lessonUrl = `editions/${edition.id}/lessons/${lesson.id}/index.json`;
-        lessons.push({ id: lesson.id, title: lesson.title, startDate: lesson.startDate, endDate: lesson.endDate, url: lessonUrl });
-        published.push({ path: lessonUrl, value: lessonOutput });
+        editions.push({
+          id: edition.id,
+          programId: edition.programId,
+          locale: edition.locale,
+          title: edition.title,
+          description: edition.description,
+          startDate: edition.startDate,
+          endDate: edition.endDate,
+          cover: edition.cover,
+          sourceName: edition.sourceName,
+          attribution: edition.attribution,
+          rightsStatement: edition.rightsStatement,
+          introduction: introduction ? { format: 'text/markdown', content: introduction } : null,
+          publicationNotes: publicationNotes ? { format: 'text/markdown', content: publicationNotes } : null,
+          url: editionUrl
+        });
+        published.push({ path: editionUrl, value: editionOutput });
+        assetDirectories.push({ source: path.join(editionDir, 'assets'), destination: path.join(outputRoot, 'editions', edition.id, 'assets') });
       }
-
-      const editionUrl = `editions/${edition.id}/index.json`;
-      const editionOutput = {
-        schemaVersion: 'sabatku-lessons-v1',
-        id: edition.id,
-        programId: edition.programId,
-        locale: edition.locale,
-        title: edition.title,
-        description: edition.description,
-        startDate: edition.startDate,
-        endDate: edition.endDate,
-        cover: edition.cover,
-        sourceName: edition.sourceName,
-        attribution: edition.attribution,
-        rightsStatement: edition.rightsStatement,
-        introduction: introduction ? { format: 'text/markdown', content: introduction } : null,
-        publicationNotes: publicationNotes ? { format: 'text/markdown', content: publicationNotes } : null,
-        lessons
-      };
-      editions.push({
-        id: edition.id,
-        programId: edition.programId,
-        locale: edition.locale,
-        title: edition.title,
-        description: edition.description,
-        startDate: edition.startDate,
-        endDate: edition.endDate,
-        cover: edition.cover,
-        sourceName: edition.sourceName,
-        attribution: edition.attribution,
-        rightsStatement: edition.rightsStatement,
-        introduction: introduction ? { format: 'text/markdown', content: introduction } : null,
-        publicationNotes: publicationNotes ? { format: 'text/markdown', content: publicationNotes } : null,
-        url: editionUrl
-      });
-      published.push({ path: editionUrl, value: editionOutput });
-      assetDirectories.push({ source: path.join(editionDir, 'assets'), destination: path.join(outputRoot, 'editions', edition.id, 'assets') });
     }
   }
-
+  const illustrations = new Map();
   const egwEditions = [];
   const egwRoot = path.join(sourceRoot, 'id', 'adult-egw-notes');
   let egwFolders = [];
@@ -286,6 +316,21 @@ async function main() {
         catch { throw new Error(`${edition.id}/${lesson.id}: missing illustration ${path.basename(assetPath)}`); }
       }
       const lessonUrl = `editions/${edition.id}/lessons/${lesson.id}/index.json`;
+      const period = edition.id.replace(/-egw$/, '');
+      const adventech = period.replace('-q','-0');
+      for (const mapping of companionReadings) {
+        const suffix = ':' + lesson.id + ':' + mapping.dayKey;
+        assert(mapping.adultStandardId === 'adult-standard:id:' + adventech + suffix &&
+          mapping.adultEasyReadingId === 'adult-easy-reading:id:' + period + '-er' + suffix &&
+          mapping.egwNotesId === 'adult-egw-notes:id:' + edition.id + suffix &&
+          (!mapping.sabatKuStandardId || mapping.sabatKuStandardId === 'adult-standard:id:' + period + '-std' + suffix),
+          lesson.id + ': incorrect EGW companion binding');
+      }
+      const image = markdown.match(/!\[[^\]]*\]\(\.\.\/\.\.\/assets\/([a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp))\)/);
+      if (image) {
+        if (!illustrations.has(edition.id)) illustrations.set(edition.id, {});
+        illustrations.get(edition.id)[lesson.id.slice(-2)] = image[1];
+      }
       const dailySections = markdown.split(/(?=^##\s+)/m).map(section => section.trim()).filter(section => section.startsWith('## '));
       assert(dailySections.length === 7, `${lesson.id}: EGW Notes must contain seven day sections`);
       const dayNames = ['Sabat Petang', 'Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat'];
@@ -456,6 +501,10 @@ async function main() {
     powerpoints: {audienceCategory: "children-youth", ageRange: {min:10,max:14,unit:"years"},programRole:"curriculum",audienceLabel:{id:"Junior/Earliteen",en:"Junior/Earliteen"}},
     cornerstone: {audienceCategory: 'children-youth', ageRange: {min:15,max:18,unit:'years'},programRole:'curriculum',audienceLabel:{id:'Remaja',en:'Youth'}},
     'realtime-faith': {audienceCategory:'children-youth',ageRange:{min:13,max:14,unit:'years'},programRole:'curriculum',audienceLabel:{id:'Teen',en:'Teen'}},
+    'adult-standard': {
+      audienceCategory: 'adult', ageRange: { min: 18, max: null, unit: 'years', plus: true }, programRole: 'edition',
+      audienceLabel: { id: 'Dewasa', en: 'Adult' }
+    },
     'adult-easy-reading': {
       audienceCategory: 'adult', ageRange: { min: 18, max: null, unit: 'years', plus: true }, programRole: 'edition',
       audienceLabel: { id: 'Dewasa', en: 'Adult' }
@@ -491,12 +540,14 @@ async function main() {
       audienceLabel: { id: aliveInJesusTrackLabel(edition.trackId), en: aliveInJesusTrackLabel(edition.trackId) },
     } : {}));
   }
+  const standard = editions.filter(e => e.programId === 'adult-standard');
   const catalog = {
     schemaVersion: 'sabatku-lessons-catalog-v1',
     generatedAt: new Date().toISOString(),
     supplements: { url: 'supplements/catalog.json', collectionCount: supplementPublications.catalog.collections.length },
     programs: [
-      withAudience({ id: 'adult-easy-reading', locale: 'id', title: 'SS Dewasa Mudah Dibaca', editions }),
+      withAudience({ id: 'adult-easy-reading', locale: 'id', title: 'SS Dewasa Mudah Dibaca', editions: editions.filter(e => e.programId === 'adult-easy-reading') }),
+      ...(standard.length ? [withAudience({ id: 'adult-standard', locale: 'id', title: 'Dewasa Standar · SabatKu', editions: standard })] : []),
       ...(egwEditions.length ? [withAudience({ id: 'adult-egw-notes', locale: 'id', title: 'Suplemen EGW Notes', editions: egwEditions })] : []),
       ...(inverseEditions.length ? [withAudience({ id: 'inverse', locale: 'id', title: 'InVerse · Pemuda Dewasa', editions: inverseEditions })] : []),
       ...(cornerstoneEditions.length ? [withAudience({id:'cornerstone',locale:'id',title:'Cornerstone Connections · Remaja',editions:cornerstoneEditions})] : []),
@@ -571,6 +622,7 @@ async function main() {
   }
 
   await rm(outputRoot, { recursive: true, force: true });
+  for (const [id, images] of illustrations) await writeJson(path.join(outputRoot, 'editions', id, 'illustrations.json'), images);
   await writeJson(path.join(outputRoot, 'catalog.json'), catalog);
   await writeJson(path.join(outputRoot, 'supplements', 'catalog.json'), supplementPublications.catalog);
   for (const file of published) await writeJson(path.join(outputRoot, file.path), file.value);

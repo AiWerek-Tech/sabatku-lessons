@@ -1,0 +1,50 @@
+{
+  "id": "lesson-04",
+  "title": "DANIEL 8: PANGLIMA BALA TENTARA SURGAWI",
+  "startDate": "2027-01-16",
+  "endDate": "2027-01-22",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "SABAT PETANG",
+      "date": "2027-01-16",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Tinjauan Sejarah Dunia (Dan. 8: 1–14)",
+      "date": "2027-01-17",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Tanduk Kecil: Bagian 1 (Dan. 8: 9, 10)",
+      "date": "2027-01-18",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Tanduk Kecil: Bagian 2 (Dan. 8: 10–12)",
+      "date": "2027-01-19",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Pelayanan Keimaman Palsu (Dan. 8: 11–13)",
+      "date": "2027-01-20",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "“Sampai Lewat Dua Ribu Tiga Ratus Petang dan Pagi” (Dan. 8: 14)",
+      "date": "2027-01-21",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pendalaman",
+      "date": "2027-01-22",
+      "file": "friday.md"
+    }
+  ]
+}

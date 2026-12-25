@@ -37,6 +37,10 @@ export async function validateSupplements(contentRoot = path.join(root, 'content
         for (const binding of collection.editionBindings) {
           assert(type.programs.includes(binding.programId) && !boundPrograms.has(binding.programId), `${dir}: invalid or duplicate edition binding`);
           assert(binding.locale === localeEntry.name && typeof binding.editionId === 'string' && /^[a-zA-Z0-9-]+$/.test(binding.editionId) && ['{number:02}', 'lesson-{number:02}'].includes(binding.unitIdPattern), `${dir}: invalid edition target`);
+          const suffix = { 'adult-easy-reading':'er', cornerstone:'cc', powerpoints:'pp' };
+          const expectedEdition = binding.programId === 'adult-standard'
+            ? quarter.name.replace('-q','-0') : quarter.name + '-' + suffix[binding.programId];
+          assert(binding.editionId === expectedEdition, dir + ': incorrect quarter binding for ' + binding.programId);
           boundPrograms.add(binding.programId);
         }
         assert(Array.isArray(collection.lessons) && collection.lessons.length > 0, `${dir}: lesson index required`);

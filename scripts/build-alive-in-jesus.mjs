@@ -236,6 +236,33 @@ export async function buildAliveInJesus(sourceRoot, outputRoot, { includeDrafts 
         });
       }
 
+      // A single-week online request does not fetch the separate family resource.
+      // Include only links already present in this edition, never infer a media URL.
+      if (['kindergarten','primary'].includes(trackId)) {
+        const audio = new Map();
+        for (const {value} of lessonDocuments) {
+          if (!value.lesson.id.startsWith('unit-resource-')) continue;
+          for (const {content} of value.readings) {
+            for (const line of content.split('\n')) {
+              const link = line.trim().match(/^\[♫\s+.+?\]\((https:\/\/sabbath-school-resources-assets\.adventech\.io\/en\/aij\/[^)]+\.mp3(?:\?[^)]*)?)\)$/i);
+              if (!link) continue;
+              const file = path.basename(new URL(link[1]).pathname);
+              const week = file.match(/^(?:(?:KD|PR)-)?(\d{1,2})(?:-[a-z0-9-]+)?\.mp3$/i)?.[1];
+              if (week) audio.set(link[1], {week:Number(week), line:line.trim()});
+            }
+          }
+        }
+        for (const {value} of lessonDocuments) {
+          const week = Number(value.lesson.id.match(/^lesson-(\d+)$/)?.[1]);
+          if (!week) continue;
+          const present = [...value.readings,...value.supplementaryReadings].map(r=>r.content).join('\n');
+          const lines = [...audio].filter(([url,item])=>item.week===week && !present.includes(url)).map(([,item])=>item.line);
+          if (!lines.length) continue;
+          assert(![...value.readings,...value.supplementaryReadings].some(r=>r.key==='weekly-audio'), 'Duplicate weekly-audio');
+          value.supplementaryReadings.push({key:'weekly-audio',title:'Audio pekan ini',format:'text/markdown',content:lines.join('\n\n')});
+        }
+      }
+
       if (edition.sourceReviewRequired === true && !(includeDrafts && edition.publicationStatus === 'draft')) {
         const review = await readJson(path.join(editionDir, 'source-review.json'));
         assert(review.schemaVersion === 'alive-in-jesus-translation-review-v1', `${edition.id}: source-review.json is missing or invalid`);
