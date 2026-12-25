@@ -46,5 +46,12 @@
       "date": "2027-01-15",
       "file": "friday.md"
     }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Benih Injil di Pantai Gading",
+      "file": "inside-story.md"
+    }
   ]
 }

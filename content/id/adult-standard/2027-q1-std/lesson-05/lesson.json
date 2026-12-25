@@ -46,5 +46,12 @@
       "date": "2027-01-29",
       "file": "friday.md"
     }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Pekabaran Advent di Cabo Verde",
+      "file": "inside-story.md"
+    }
   ]
 }

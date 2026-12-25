@@ -46,5 +46,12 @@
       "date": "2027-01-01",
       "file": "friday.md"
     }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Doa untuk Seorang Anak",
+      "file": "inside-story.md"
+    }
   ]
 }

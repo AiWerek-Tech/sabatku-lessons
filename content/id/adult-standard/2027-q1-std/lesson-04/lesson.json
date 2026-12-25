@@ -46,5 +46,12 @@
       "date": "2027-01-22",
       "file": "friday.md"
     }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Pengubahan Hidup Koffi",
+      "file": "inside-story.md"
+    }
   ]
 }
