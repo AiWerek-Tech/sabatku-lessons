@@ -1,0 +1,803 @@
+{
+  "id": "2027-q1-egw",
+  "programId": "adult-egw-notes",
+  "locale": "id",
+  "title": "Catatan EGW — Sekolah Sabat Dewasa, Triwulan I 2027",
+  "description": "Suplemen Catatan Ellen G. White untuk Sekolah Sabat Dewasa Triwulan I 2027 (Nubuatan-Nubuatan Apokaliptik). Bacaan Indonesia ditautkan berdasarkan hari dan nomor pelajaran.",
+  "startDate": "2026-12-26",
+  "endDate": "2027-03-26",
+  "cover": "editions/2027-q1-egw/assets/cover.jpg",
+  "sourceName": "Ellen G. White Notes on the Adult Bible Study Guide · Pacific Press Publishing Association",
+  "attribution": "Terjemahan bebas Bahasa Indonesia oleh tim penerjemah resmi SabatKu dari sumber resmi Supplemental EGW Notes (Adventech / Pacific Press Publishing Association).",
+  "rightsStatement": "Materi disediakan oleh tim penerjemah resmi SabatKu untuk akses publik melalui SabatKu. Hak atas karya sumber tetap pada pemegang hak terkait.",
+  "publicationStatus": "published",
+  "sourceFormat": [
+    "Adventech API resmi (bahasa Inggris)"
+  ],
+  "lessonCount": 13,
+  "contributors": [
+    "Tim penerjemah resmi SabatKu"
+  ],
+  "lessons": [
+    {
+      "id": "lesson-01",
+      "title": "Menafsirkan Nubuatan Apokaliptik",
+      "startDate": "2026-12-26",
+      "endDate": "2027-01-01",
+      "file": "lesson-01/lesson.json",
+      "notesFile": "lesson-01/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-01:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-01:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-01:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-01:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-01:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-01:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-01:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-01:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-01:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-01:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-01:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-01:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-01:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-01:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-01:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-01:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-01:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-01:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-01:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-01:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-01:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-01:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-01:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-01:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-01:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-01:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-01:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-01:friday"
+        }
+      ],
+      "sourcePage": 1
+    },
+    {
+      "id": "lesson-02",
+      "title": "Daniel 2 dan 7: Dasar-Dasar Nubuat Apokaliptik",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-08",
+      "file": "lesson-02/lesson.json",
+      "notesFile": "lesson-02/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-02:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-02:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-02:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-02:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-02:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-02:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-02:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-02:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-02:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-02:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-02:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-02:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-02:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-02:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-02:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-02:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-02:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-02:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-02:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-02:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-02:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-02:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-02:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-02:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-02:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-02:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-02:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-02:friday"
+        }
+      ],
+      "sourcePage": 2
+    },
+    {
+      "id": "lesson-03",
+      "title": "Anak Manusia dan Penghakiman Terakhir",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-15",
+      "file": "lesson-03/lesson.json",
+      "notesFile": "lesson-03/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-03:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-03:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-03:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-03:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-03:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-03:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-03:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-03:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-03:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-03:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-03:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-03:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-03:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-03:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-03:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-03:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-03:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-03:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-03:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-03:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-03:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-03:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-03:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-03:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-03:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-03:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-03:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-03:friday"
+        }
+      ],
+      "sourcePage": 3
+    },
+    {
+      "id": "lesson-04",
+      "title": "Daniel 8: Panglima Bala Tentara Surgawi",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-22",
+      "file": "lesson-04/lesson.json",
+      "notesFile": "lesson-04/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-04:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-04:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-04:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-04:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-04:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-04:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-04:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-04:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-04:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-04:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-04:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-04:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-04:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-04:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-04:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-04:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-04:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-04:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-04:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-04:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-04:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-04:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-04:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-04:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-04:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-04:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-04:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-04:friday"
+        }
+      ],
+      "sourcePage": 4
+    },
+    {
+      "id": "lesson-05",
+      "title": "Daniel 9: Kedatangan Mesias",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-29",
+      "file": "lesson-05/lesson.json",
+      "notesFile": "lesson-05/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-05:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-05:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-05:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-05:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-05:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-05:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-05:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-05:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-05:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-05:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-05:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-05:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-05:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-05:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-05:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-05:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-05:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-05:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-05:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-05:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-05:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-05:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-05:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-05:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-05:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-05:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-05:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-05:friday"
+        }
+      ],
+      "sourcePage": 5
+    },
+    {
+      "id": "lesson-06",
+      "title": "Hari Pendamaian Akhir Zaman",
+      "startDate": "2027-01-30",
+      "endDate": "2027-02-05",
+      "file": "lesson-06/lesson.json",
+      "notesFile": "lesson-06/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-06:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-06:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-06:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-06:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-06:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-06:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-06:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-06:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-06:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-06:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-06:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-06:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-06:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-06:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-06:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-06:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-06:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-06:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-06:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-06:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-06:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-06:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-06:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-06:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-06:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-06:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-06:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-06:friday"
+        }
+      ],
+      "sourcePage": 6
+    },
+    {
+      "id": "lesson-07",
+      "title": "Matius 24: Khotbah Yesus tentang Nubuatan Apokaliptik",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-12",
+      "file": "lesson-07/lesson.json",
+      "notesFile": "lesson-07/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-07:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-07:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-07:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-07:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-07:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-07:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-07:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-07:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-07:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-07:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-07:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-07:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-07:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-07:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-07:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-07:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-07:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-07:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-07:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-07:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-07:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-07:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-07:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-07:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-07:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-07:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-07:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-07:friday"
+        }
+      ],
+      "sourcePage": 7
+    },
+    {
+      "id": "lesson-08",
+      "title": "Anak, Gereja, dan Naga: Wahyu 12",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-19",
+      "file": "lesson-08/lesson.json",
+      "notesFile": "lesson-08/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-08:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-08:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-08:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-08:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-08:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-08:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-08:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-08:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-08:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-08:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-08:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-08:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-08:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-08:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-08:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-08:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-08:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-08:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-08:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-08:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-08:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-08:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-08:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-08:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-08:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-08:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-08:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-08:friday"
+        }
+      ],
+      "sourcePage": 8
+    },
+    {
+      "id": "lesson-09",
+      "title": "Naga Melawan Umat Sisa: Bagian 1",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-26",
+      "file": "lesson-09/lesson.json",
+      "notesFile": "lesson-09/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-09:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-09:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-09:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-09:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-09:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-09:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-09:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-09:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-09:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-09:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-09:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-09:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-09:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-09:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-09:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-09:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-09:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-09:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-09:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-09:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-09:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-09:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-09:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-09:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-09:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-09:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-09:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-09:friday"
+        }
+      ],
+      "sourcePage": 9
+    },
+    {
+      "id": "lesson-10",
+      "title": "Naga Melawan Umat Sisa: Bagian 2",
+      "startDate": "2027-02-27",
+      "endDate": "2027-03-05",
+      "file": "lesson-10/lesson.json",
+      "notesFile": "lesson-10/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-10:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-10:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-10:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-10:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-10:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-10:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-10:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-10:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-10:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-10:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-10:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-10:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-10:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-10:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-10:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-10:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-10:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-10:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-10:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-10:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-10:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-10:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-10:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-10:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-10:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-10:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-10:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-10:friday"
+        }
+      ],
+      "sourcePage": 10
+    },
+    {
+      "id": "lesson-11",
+      "title": "Pekabaran Tiga Malaikat: Wahyu 14:1–12",
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-12",
+      "file": "lesson-11/lesson.json",
+      "notesFile": "lesson-11/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-11:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-11:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-11:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-11:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-11:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-11:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-11:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-11:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-11:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-11:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-11:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-11:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-11:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-11:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-11:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-11:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-11:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-11:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-11:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-11:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-11:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-11:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-11:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-11:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-11:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-11:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-11:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-11:friday"
+        }
+      ],
+      "sourcePage": 11
+    },
+    {
+      "id": "lesson-12",
+      "title": "Puncak Pengharapan Apokaliptik: Pengharapan yang Penuh Bahagia",
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-19",
+      "file": "lesson-12/lesson.json",
+      "notesFile": "lesson-12/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-12:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-12:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-12:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-12:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-12:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-12:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-12:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-12:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-12:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-12:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-12:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-12:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-12:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-12:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-12:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-12:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-12:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-12:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-12:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-12:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-12:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-12:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-12:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-12:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-12:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-12:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-12:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-12:friday"
+        }
+      ],
+      "sourcePage": 12
+    },
+    {
+      "id": "lesson-13",
+      "title": "Bersiap Menyambut Penggenapan Akhir Zaman",
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-26",
+      "file": "lesson-13/lesson.json",
+      "notesFile": "lesson-13/notes.md",
+      "companionReadings": [
+        {
+          "dayKey": "sabbath",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-13:sabbath",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-13:sabbath",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-13:sabbath",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-13:sabbath"
+        },
+        {
+          "dayKey": "sunday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-13:sunday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-13:sunday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-13:sunday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-13:sunday"
+        },
+        {
+          "dayKey": "monday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-13:monday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-13:monday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-13:monday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-13:monday"
+        },
+        {
+          "dayKey": "tuesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-13:tuesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-13:tuesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-13:tuesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-13:tuesday"
+        },
+        {
+          "dayKey": "wednesday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-13:wednesday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-13:wednesday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-13:wednesday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-13:wednesday"
+        },
+        {
+          "dayKey": "thursday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-13:thursday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-13:thursday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-13:thursday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-13:thursday"
+        },
+        {
+          "dayKey": "friday",
+          "adultStandardId": "adult-standard:id:2027-01:lesson-13:friday",
+          "sabatKuStandardId": "adult-standard:id:2027-q1-std:lesson-13:friday",
+          "adultEasyReadingId": "adult-easy-reading:id:2027-q1-er:lesson-13:friday",
+          "egwNotesId": "adult-egw-notes:id:2027-q1-egw:lesson-13:friday"
+        }
+      ],
+      "sourcePage": 13
+    }
+  ]
+}

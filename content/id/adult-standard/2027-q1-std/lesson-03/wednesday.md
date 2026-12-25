@@ -4,9 +4,7 @@ Betapa pun tidak menyenangkannya topik tersebut, hukuman terakhir bagi orang-ora
 
 Bagaimana Wahyu 20: 11–15 menggambarkan penghakiman atas orang-orang fasik?
 
-Penghakiman atas orang fasik juga mencakup tahap penyelidikan sebelum pelaksanaan hukuman terakhir. Penyelidikan ini terjadi selama milenium, dan orang-orang yang diselamatkan berpartisipasi di dalamnya (Why. 20: 4). Ini termasuk menjatuhkan penghukuman kepada Iblis dan malaikat-malaikatnya (1 Kor. 6: 2, 3; 2 Ptr. 2: 4). Pada akhir milenium barulah hukuman tersebut dilaksanakan, yaitu kebinasaan orang-orang fasik (Why. 20: 12–15). Pelajarilah ringkasan proses penghakiman berikut ini:
-
-Di manakah dalam sejarah keselamatan Daniel menempatkan penghakiman terakhir? Bacalah Dan. 7: 9, 10, 25, 26.
+Penghakiman atas orang fasik juga mencakup tahap penyelidikan sebelum pelaksanaan hukuman terakhir. Penyelidikan ini terjadi selama milenium, dan orang-orang yang diselamatkan berpartisipasi di dalamnya (Why. 20: 4). Ini termasuk menjatuhkan penghakuman kepada Iblis dan malaikat-malaikatnya (1 Kor. 6: 2, 3; 2 Ptr. 2: 4). Pada akhir milenium barulah hukuman tersebut dilaksanakan, yaitu kebinasaan orang-orang fasik (Why. 20: 12–15). Pelajarilah ringkasan proses penghakiman berikut ini:
 
 ### Penghakiman Dimulai  ·  Kedatangan Kristus yang Kedua Kali  ·  Milenium  ·  Penghakiman Berakhir
 

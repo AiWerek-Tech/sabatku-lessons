@@ -1,0 +1,57 @@
+{
+  "id": "lesson-04",
+  "title": "Daniel 8: Panglima Bala Tentara Surga",
+  "startDate": "2027-01-16",
+  "endDate": "2027-01-22",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-01-16",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Tinjauan Kembali tentang Sejarah",
+      "date": "2027-01-17",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Tanduk Kecil: Bagian 1",
+      "date": "2027-01-18",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Tanduk Kecil: Bagian 2",
+      "date": "2027-01-19",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Agama Palsu",
+      "date": "2027-01-20",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "“Selama 2.300 Petang dan Pagi”",
+      "date": "2027-01-21",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-01-22",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Awal yang Baru bagi Koffi",
+      "file": "inside-story.md"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+## Allah Menanam “Benih” Iman di Pantai Gading
+
+Kisah berdirinya Gereja Masehi Advent Hari Ketujuh di Pantai Gading (Côte d’Ivoire) bermula dari penduduk setempat. Kabar Baik tentang Yesus menyentuh hati para pria dan wanita di sana. Bahkan sebelum para misionaris gereja tiba, masyarakat telah mendengar kabar mengenai kedatangan Yesus yang sudah dekat.
+
+Salah satu kota pertama di Pantai Gading yang penduduknya percaya kepada Yesus adalah Tiemelekro, yang terletak di sepanjang jalur kereta api penghubung Abidjan dan Niger. Tidak lama kemudian, Kabar Baik tentang Yesus pun tersebar ke desa-desa lain. Dua pedagang dari negara tetangga Ghana (yang waktu itu disebut Gold Coast) datang ke Pantai Gading. Mereka bernama Bley dan Essien—umat Advent Hari Ketujuh pertama di Pantai Gading. Keduanya menetap di Tiemelekro sekitar tahun 1920 dan merintis sebuah kelompok kecil umat Advent Hari Ketujuh.
+
+Jemaat di Ghana mendengar kabar tentang umat Advent Hari Ketujuh baru di Pantai Gading itu, lalu mengutus seorang pendeta Ghana bernama John Kwabena Garbrah untuk mengunjungi mereka. Dalam kunjungannya, ia membaptis enam orang. Antara tahun 1937 hingga Perang Dunia II, sebagian besar jemaat di Pantai Gading mengikuti perkembangan Gereja Masehi Advent Hari Ketujuh sedunia melalui majalah berbahasa Prancis berjudul *Sign of the Times*. Masa-masa itu memang sulit bagi anggota jemaat di Pantai Gading, namun gereja tetap bertumbuh.
+
+Kemudian, dua pemuda setempat, Felix Donkor dan John Zakka, menjadi pekerja pertama dari Pantai Gading yang berangkat ke Ghana untuk mengikuti pelatihan Alkitab. Pada tahun 1946, misionaris asing pertama tiba dari Amerika Serikat, yaitu Gordon M. Ellstrom dan J. L. Jespersen. Bersama keluarga mereka, keduanya tinggal di pondok-pondok pantai sederhana selama bertahun-tahun sebelum akhirnya membeli sebidang tanah di Abidjan. Di sana mereka mendirikan kantor pusat pelayanan yang pertama, lengkap dengan gedung gereja kecil, toko buku, dan rumah-rumah yang lahannya masih dimanfaatkan gereja hingga hari ini.
+
+Pada tahun 1953, Jacob Gbessin menjadi penginjil literatur pertama dari Pantai Gading. Pada tahun yang sama, J. R. Buzenet (seorang pekerja Alkitab asal Prancis) dan Bah Amadou (berasal dari Senegal, yang dahulunya seorang Muslim) membuka sekolah Advent Hari Ketujuh pertama di Bouaké. Tidak lama berselang, keduanya juga mendirikan sekolah menengah Advent Hari Ketujuh di Bouaké yang masih berdiri hingga kini. Pendidikan menjadi pilar penting pelayanan gereja di Pantai Gading dan telah menolong banyak siswa di seluruh negeri. Kisah ini mengingatkan kita bahwa ketika Allah menanam “benih” iman, tidak ada satu pun yang dapat menghalanginya bertumbuh menjadi tuaian yang melimpah. “Tuaian” itu terus memelihara dan memberkati banyak orang dari generasi ke generasi.
+
+*(Diadaptasi dari artikel ESDA oleh Assienin Grah Salomon: encyclopedia.adventist.org)*
+
+*Disediakan oleh Kantor Misi Advent General Conference, yang menggunakan persembahan misi Sekolah Sabat untuk menyebarkan Injil ke seluruh dunia. Bacalah kisah-kisah baru setiap hari di AdventistMission.org.*

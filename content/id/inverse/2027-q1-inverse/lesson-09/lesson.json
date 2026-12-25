@@ -1,0 +1,60 @@
+{
+  "id": "lesson-09",
+  "title": "Penyataan tentang Yesus",
+  "sourceTitle": "A Revelation of Jesus",
+  "startDate": "2027-02-21",
+  "endDate": "2027-02-27",
+  "readings": [
+    {
+      "key": "sunday",
+      "title": "inTro",
+      "date": "2027-02-21",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "inGest",
+      "date": "2027-02-22",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "inTerpret",
+      "date": "2027-02-23",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "inSpect",
+      "date": "2027-02-24",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "inVite",
+      "date": "2027-02-25",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "inSight",
+      "date": "2027-02-26",
+      "file": "friday.md"
+    },
+    {
+      "key": "sabbath",
+      "title": "inQuire",
+      "date": "2027-02-27",
+      "file": "sabbath.md"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "lesson-pdf",
+      "title": "PDF Pelajaran 09 · Penyataan tentang Yesus (Inggris)",
+      "file": "../../assets/inverse-lesson-09.pdf"
+    }
+  ],
+  "bibleReading": "Wahyu 1",
+  "illustration": "../assets/adventech-cover-09.png"
+}

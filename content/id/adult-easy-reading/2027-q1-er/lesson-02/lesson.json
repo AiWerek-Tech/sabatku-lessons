@@ -1,0 +1,57 @@
+{
+  "id": "lesson-02",
+  "title": "Daniel 2 dan Daniel 7",
+  "startDate": "2027-01-02",
+  "endDate": "2027-01-08",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-01-02",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Dua Mimpi, Satu Pekabaran",
+      "date": "2027-01-03",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Binatang yang Keempat",
+      "date": "2027-01-04",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Tanduk Kecil: Bagian 1",
+      "date": "2027-01-05",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Tanduk Kecil: Bagian 2",
+      "date": "2027-01-06",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Pekabaran Khusus Pertama tentang Waktu",
+      "date": "2027-01-07",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-01-08",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "“Sekolah Adalah Masa Depanmu”",
+      "file": "inside-story.md"
+    }
+  ]
+}

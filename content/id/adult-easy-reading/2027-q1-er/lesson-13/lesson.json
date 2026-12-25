@@ -1,0 +1,57 @@
+{
+  "id": "lesson-13",
+  "title": "Bersiap Menyambut Kedatangan Kedua Kali",
+  "startDate": "2027-03-20",
+  "endDate": "2027-03-26",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-03-20",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Pelajaran tentang Membagikan Kabar Baik",
+      "date": "2027-03-21",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Menjawab Undangan Itu",
+      "date": "2027-03-22",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Hidup dalam Damai Bersama Yesus",
+      "date": "2027-03-23",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Bertumbuh di dalam Yesus",
+      "date": "2027-03-24",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Henokh: Berjalan Bersama Allah",
+      "date": "2027-03-25",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-03-26",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Suara di Tengah Kegelapan: Bagian 2",
+      "file": "inside-story.md"
+    }
+  ]
+}

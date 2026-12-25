@@ -1,0 +1,57 @@
+{
+  "id": "lesson-05",
+  "title": "Daniel 9: Kedatangan Juruselamat",
+  "startDate": "2027-01-23",
+  "endDate": "2027-01-29",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-01-23",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Doa Daniel",
+      "date": "2027-01-24",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Daniel 8 dan Daniel 9",
+      "date": "2027-01-25",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Persembahan yang Hidup",
+      "date": "2027-01-26",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Kedatangan Juruselamat",
+      "date": "2027-01-27",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Tanggal-Tanggal Penting Selama 70 Minggu",
+      "date": "2027-01-28",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-01-29",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Gereja Masehi Advent Hari Ketujuh di Cabo Verde",
+      "file": "inside-story.md"
+    }
+  ]
+}

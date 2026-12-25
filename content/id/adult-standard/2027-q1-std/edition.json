@@ -8,18 +8,12 @@
   "endDate": "2027-01-29",
   "sourceName": "RP SS · Sekolah Sabat Dewasa",
   "attribution": "Ángel Manuel Rodríguez. Pelajaran Sekolah Sabat Januari–Maret 2027. Teks Indonesia dari RP SS, basis data ss.db.",
-  "rightsStatement": "Tim SabatKu mengonfirmasi izin publikasi digital dan penyimpanan offline di Sekolah Sabat dan Buku.",
+  "rightsStatement": "Tim SabatKu mengonfirmasi izin publikasi digital dan penyimpanan offline di Sekolah Sabat.",
   "publicationStatus": "published",
   "introductionFile": "introduction.md",
   "publicationNotesFile": "publication-notes.md",
   "lessonCount": 5,
   "plannedLessons": 13,
   "partial": true,
-  "cover": "editions/2027-q1-std/assets/cover.png",
-  "bookExport": {
-    "author": "Ángel Manuel Rodríguez",
-    "revision": "1",
-    "permissionNote": "Tim SabatKu mengonfirmasi izin publikasi digital dan penyimpanan offline di Sekolah Sabat dan Buku.",
-    "offlineAllowed": true
-  }
+  "cover": "editions/2027-q1-std/assets/cover.jpg"
 }

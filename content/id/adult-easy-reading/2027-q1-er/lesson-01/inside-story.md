@@ -1,0 +1,17 @@
+## Doa untuk Seorang Anak
+
+*oleh seorang Pekerja Alkitab Global Mission*
+
+Sebagai seorang pekerja Alkitab Global Mission, saya diutus ke Afrika Barat. Orang-orang yang tinggal di sana tidak mudah menerima umat Kristen. Karena itu, saya mulai berkunjung dari rumah ke rumah. Saya mengunjungi para tetangga dan penduduk lain di kota tempat tinggal saya. Saya ingin menjadi bagian dari kehidupan mereka serta memahami apa yang membuat mereka gembira atau sedih. Saya ingin menunjukkan kasih Yesus secara nyata. Maka, saya menghadiri acara pernikahan dan pemakaman mereka, serta ikut membantu berbagai kegiatan masyarakat. Tidak lama kemudian, orang-orang menyadari bahwa saya datang bukan untuk menyalahkan kepercayaan mereka atau memaksa mereka berpindah agama. Saya datang untuk menjadi sahabat mereka.
+
+Ada satu keluarga yang sungguh menyentuh hati saya. Sang istri sudah berkali-kali berusaha memiliki anak, namun setiap kali kandungannya gugur dan bayinya meninggal sebelum lahir. Pasangan itu sangat berduka karena mereka begitu merindukan seorang buah hati. Banyak tetangga turut merasa iba kepada mereka. Saya pun memutuskan untuk mendoakan mereka. Saya mulai berdoa dan berpuasa—menahan diri dari makan untuk sementara waktu—memohon kepada Allah agar memberkati perempuan ini dengan seorang bayi yang sehat.
+
+Saya berlutut dan berdoa bersamanya. Saya memohon kepada Tuhan agar mengingat putri-Nya ini dan mengaruniakan anak yang sangat ia rindukan. Berminggu-minggu kemudian, perempuan itu mengetahui bahwa ia hamil lagi. Kali ini, kandungannya terjaga dengan baik. Ia melahirkan seorang bayi yang cantik dan sehat! Sukacita besar memenuhi rumah itu dan seluruh lingkungan sekitar. Semua orang tahu bahwa mukjizat telah terjadi, dan mereka pun memuji Allah. Doa yang terjawab itu menjadi kesaksian yang berkuasa tentang Allah yang hidup, yang terus menjawab doa-doa kita hari ini.
+
+Semakin banyak orang mendengar kabar tentang bayi mukjizat itu. Tidak lama kemudian, mereka mengundang saya berkunjung dan berdoa di rumah mereka. Saya mulai membagikan kisah-kisah Alkitab tentang bagaimana Allah menyelamatkan umat-Nya, serta bagaimana Yesus menyembuhkan orang sakit dan memelihara mereka yang berkekurangan. Kisah-kisah itu menyentuh hati mereka. Segera, banyak orang ingin belajar Alkitab bersama saya.
+
+Kami mengajarkan 28 Kepercayaan Dasar Gereja Masehi Advent Hari Ketujuh kepada para petobat baru itu. Kami juga berkumpul bersama untuk membahas kesehatan, keluarga, dan cara membangun usaha kecil. Pertemuan-pertemuan ini menolong masyarakat meningkatkan kualitas hidup mereka. Tidak lama kemudian, para pria dan wanita setempat bertumbuh menjadi pemimpin jemaat yang rindu membagikan iman mereka kepada sesama.
+
+Saya melayani di tengah masyarakat non-Kristen yang membuat usaha membagikan iman bukanlah perkara mudah. Banyak orang belum mau mendengarkan apa yang kita katakan sebelum mereka melihat bahwa kita sungguh peduli. Namun metode Yesus untuk menyentuh hati manusia selalu berhasil: luangkan waktu bersama mereka, tunjukkan kasih, penuhi kebutuhan mereka, lalu undanglah mereka mengikut Yesus. Melalui doa, persahabatan, dan kasih, saya bekerja sama dengan Allah untuk merintis kelompok jemaat baru di tempat ini. Segala pujian bagi Allah!
+
+*Disediakan oleh Kantor Misi Advent General Conference, yang menggunakan persembahan misi Sekolah Sabat untuk menyebarkan Injil ke seluruh dunia. Bacalah kisah-kisah baru setiap hari di AdventistMission.org.*

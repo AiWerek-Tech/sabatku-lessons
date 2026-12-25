@@ -1,0 +1,60 @@
+{
+  "id": "lesson-08",
+  "title": "Yesus Memulihkan Segala Sesuatu",
+  "sourceTitle": "Jesus Makes Things Right",
+  "startDate": "2027-02-14",
+  "endDate": "2027-02-20",
+  "readings": [
+    {
+      "key": "sunday",
+      "title": "inTro",
+      "date": "2027-02-14",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "inGest",
+      "date": "2027-02-15",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "inTerpret",
+      "date": "2027-02-16",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "inSpect",
+      "date": "2027-02-17",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "inVite",
+      "date": "2027-02-18",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "inSight",
+      "date": "2027-02-19",
+      "file": "friday.md"
+    },
+    {
+      "key": "sabbath",
+      "title": "inQuire",
+      "date": "2027-02-20",
+      "file": "sabbath.md"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "lesson-pdf",
+      "title": "PDF Pelajaran 08 · Yesus Memulihkan Segala Sesuatu (Inggris)",
+      "file": "../../assets/inverse-lesson-08.pdf"
+    }
+  ],
+  "bibleReading": "Daniel 8:13, 14",
+  "illustration": "../assets/adventech-cover-08.png"
+}

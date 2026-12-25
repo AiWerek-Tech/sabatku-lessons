@@ -1,0 +1,60 @@
+{
+  "id": "lesson-11",
+  "title": "Yesus dalam Ketujuh Meterai",
+  "sourceTitle": "Jesus in the Seven Seals",
+  "startDate": "2027-03-07",
+  "endDate": "2027-03-13",
+  "readings": [
+    {
+      "key": "sunday",
+      "title": "inTro",
+      "date": "2027-03-07",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "inGest",
+      "date": "2027-03-08",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "inTerpret",
+      "date": "2027-03-09",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "inSpect",
+      "date": "2027-03-10",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "inVite",
+      "date": "2027-03-11",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "inSight",
+      "date": "2027-03-12",
+      "file": "friday.md"
+    },
+    {
+      "key": "sabbath",
+      "title": "inQuire",
+      "date": "2027-03-13",
+      "file": "sabbath.md"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "lesson-pdf",
+      "title": "PDF Pelajaran 11 · Yesus dalam Ketujuh Meterai (Inggris)",
+      "file": "../../assets/inverse-lesson-11.pdf"
+    }
+  ],
+  "bibleReading": "Wahyu 4–6",
+  "illustration": "../assets/adventech-cover-11.png"
+}

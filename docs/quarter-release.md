@@ -9,20 +9,19 @@ Draf berada di drafts/2027-q1/id dan diabaikan Git. Generator tidak menimpa nask
 
 ## Dewasa Standar
 
-ID SabatKu 2027-q1-std dipisah dari Adventech 2027-01 agar progres dan sorotan kedua sumber tidak saling menimpa. Android yang mendukung -std mengutamakan Adventech pada rentang tanggal aktif. Pemetaan pendamping memakai ID standar Adventech. Edisi lama tetap dapat memperoleh materi melalui Buku. Progres kedua menu terpisah.
+ID SabatKu 2027-q1-std dipisah dari Adventech 2027-01 agar progres dan sorotan kedua sumber tidak saling menimpa. Android yang mendukung -std mengutamakan Adventech pada rentang tanggal aktif dan otomatis menggunakan 2027-q1-std di menu Sekolah Sabat saat Adventech belum tersedia. Pemetaan pendamping memakai ID standar Adventech. Sekolah Sabat Dewasa Standar diterbitkan langsung di katalog Sekolah Sabat (`sabatku-lessons`), bukan di Perpustakaan Buku (`sabatku-books`).
 
 Untuk sumber RP SS, gunakan Python dan beautifulsoup4. Gunakan direktori keluaran baru setiap kali.
 
     python scripts/import-standard.py ss.db tmp/import-02 --year 2027 --quarter 1
 
-Periksa hasil terhadap sumber. Importir memerlukan pekan lengkap dan berurutan. Judul di awal bacaan dipindahkan ke metadata. Tabel ditulis per baris. Cocokkan minggu lama, salin minggu tambahan dan pertahankan ID lama serta metadata yang disetujui. Sesuaikan lessonCount, judul, deskripsi, sampul dan endDate sampai Jumat terakhir yang sudah tersedia. Gunakan partial=true dan plannedLessons=13 selama edisi belum lengkap. Naikkan bookExport.revision setiap rilis, gunakan partial=false saat lengkap. Pastikan bookExport mencantumkan penulis, izin publikasi dan offline. Jangan masukkan APK atau database mentah.
+Periksa hasil terhadap sumber. Importir memerlukan pekan lengkap dan berurutan. Judul di awal bacaan dipindahkan ke metadata. Tabel ditulis per baris. Cocokkan minggu lama, salin minggu tambahan dan pertahankan ID lama serta metadata yang disetujui. Sesuaikan lessonCount, judul, deskripsi, sampul dan endDate sampai Jumat terakhir yang sudah tersedia. Gunakan partial=true dan plannedLessons=13 selama edisi belum lengkap, lalu ubah menjadi partial=false saat 13 pekan lengkap. Jangan masukkan APK atau database mentah.
 
     npm run validate
     npm run build:content
     npm test
-    npm run export:standard -- --period 2027-q1 --output tmp/book-02
 
-Bandingkan dan salin folder ss-dewasa-2027-q1 ke sabatku-books/content/id. Periksa kembali isi serta izin, jalankan npm run validate dan npm test di sabatku-books. Kedua repo memiliki workflow Pages masing-masing. Periksa catalog.json dan checksum setelah push. Pada aplikasi lama, buka Buku, segarkan katalog lalu cari Sekolah Sabat Dewasa Standar. Unduh untuk membaca tanpa internet. Edisi di Buku tidak mengisi progres kelas.
+Periksa `catalog.json` dan checksum setelah push ke `sabatku-lessons`. Materi akan langsung tampil di menu Sekolah Sabat pada aplikasi Android yang mendukung edisi `-std`.
 
 ## Media
 

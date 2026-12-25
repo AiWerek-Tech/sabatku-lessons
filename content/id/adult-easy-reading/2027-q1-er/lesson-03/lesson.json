@@ -1,0 +1,57 @@
+{
+  "id": "lesson-03",
+  "title": "Yesus Hakim Kita",
+  "startDate": "2027-01-09",
+  "endDate": "2027-01-15",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-01-09",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Allah yang Menghakimi",
+      "date": "2027-01-10",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Pekerjaan Yesus sebagai Hakim Kita",
+      "date": "2027-01-11",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Kapankah Allah Menghakimi Kita?",
+      "date": "2027-01-12",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Setan dan Para Pengikutnya Dihakimi",
+      "date": "2027-01-13",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Mengapa Allah Akan Menghakimi",
+      "date": "2027-01-14",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-01-15",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Allah Menanam “Benih” Iman di Pantai Gading",
+      "file": "inside-story.md"
+    }
+  ]
+}

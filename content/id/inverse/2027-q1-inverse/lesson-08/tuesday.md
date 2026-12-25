@@ -1,0 +1,18 @@
+## Apa yang Sesungguhnya Terjadi
+
+Keesokan pagi setelah Kekecewaan Besar, dua orang pengikut gerakan Miller yang patah hati memutuskan pergi mengunjungi sesama rekan seiman. Sambil berjalan melintasi ladang jagung untuk menghindari ejekan orang di jalan raya, salah seorang dari mereka, Hiram Edson, tiba-tiba tersentak oleh sebuah pemikiran. Ia tertegun saat merenungkan gambaran kitab Ibrani tentang Kristus sebagai Imam Besar di Bait Suci surgawi. Sebelumnya, kaum Miller mengajarkan bahwa bumi inilah bait suci yang akan disucikan dengan api pada Kedatangan Kedua kali. Mungkinkah penyucian itu justru berlangsung di Bait Suci surgawi, dan pekerjaan itu baru saja dimulai?
+
+Dengan penuh semangat, Hiram membagikan pemikiran itu kepada temannya, dan terbukalah jalan penyelidikan baru bagi umat percaya yang berduka itu. Owen Russell Loomis Crosier ikut bergabung dalam pendalaman tersebut, dan sekitar setahun kemudian ia menuliskan penjelasan terperinci mengenai pandangan ini yang diterbitkan dalam *The Day-Star Extra*. Mengenai tulisan tersebut, Hiram Edson menyatakan, “Kami telah memeriksa pokok yang disampaikan Saudara Crosier dengan penuh doa dalam terang firman Allah, dan kami sepenuhnya yakin bahwa hal ini merupakan makanan rohani tepat pada waktunya; jika ditelaah dan dipahami dengan benar, hal ini akan menyelesaikan banyak kesulitan dalam pikiran banyak saudara kita saat ini.”¹ Dr. F. B. Hahn, seorang dokter, turut menyebarluaskan pandangan ini melalui terbitannya, *Day-Dawn*.
+
+Tak lama kemudian, terbentuklah sekelompok umat percaya yang menyadari bahwa Gerakan Advent bukanlah sekadar kekeliruan. Allah telah mengizinkan kaum Advent gerakan Miller melewatkan sesuatu yang, bila dilihat kembali, sebenarnya tampak jelas. Mereka sampai pada tanggal Oktober 1844 dengan menghitung jatuhnya Hari Pendamaian (yang dalam bahasa Ibrani dikenal sebagai *Yom Kippur*) pada tahun tersebut. Namun mereka belum menyadari bahwa rangkaian upacara Hari Pendamaian itu mengarah pada karya surgawi dan rohani, bukan peristiwa jasmani di bumi. Melalui pendalaman lanjutan—terutama atas Imamat 16 serta Ibrani 8 dan 9—mereka memahami bahwa pelayanan Kristus sebagai Imam Besar berpusat di surga, bukan di bumi. Mereka mendapati bahwa penyucian akhir Bait Suci di surga pasti melibatkan penghakiman: nama orang-orang yang mengaku percaya tetapi tidak memiliki hubungan sejati dengan Allah dihapus dari Kitab Kehidupan (Why. 3:5), sedangkan dosa-dosa umat Allah yang sejati dihapuskan untuk selama-lamanya dari kitab catatan (Kis. 3:19). Sama seperti pada Hari Pendamaian di bumi, karya ini mengundang keterlibatan kita: “Sementara penghakiman pemeriksaan berlangsung di surga, sementara dosa-dosa orang percaya yang bertobat sedang disingkirkan dari Bait Suci, harus ada pekerjaan penyucian yang khusus—yaitu menyingkirkan dosa—di antara umat Allah di bumi.”² Selagi Imam Besar menyucikan Bait Suci di surga, kita pun harus membiarkan Dia menyucikan hati kita dari dosa.
+
+Setelah melihat kembali ayat yang telah Anda salin dan beri tanda, apa saja kesimpulan utama yang Anda peroleh?
+
+Pernahkah Anda menemukan hal baru dalam pendalaman Alkitab yang menunjukkan bahwa pemahaman lama Anda ternyata kurang tepat sebagian? Bagaimana pengalaman itu memengaruhi iman Anda kepada Allah, dan pelajaran apa yang Anda petik?
+
+Menurut Anda, apakah sikap hati penting dalam mempelajari Alkitab? Jika ya, bagaimana pengaruhnya dan mengapa hal itu penting?
+
+*Hafalkan Daniel 8:14. Tuliskan berulang kali untuk membantu Anda mengingatnya.*
+
+1. Hiram Edson, *The Day-Star Extra*, 7 Februari 1846.
+2. Ellen G. White, *The Great Controversy* (1911), hlm. 425.

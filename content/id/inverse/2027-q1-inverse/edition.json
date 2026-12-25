@@ -1,0 +1,147 @@
+{
+  "id": "2027-q1-inverse",
+  "programId": "inverse",
+  "locale": "id",
+  "title": "Yesus dalam Nubuat Apokaliptik · InVerse · Triwulan I 2027",
+  "description": "Panduan InVerse Pemuda Dewasa, Triwulan I 2027 (27 Desember 2026 – 27 Maret 2027). Terjemahan Bahasa Indonesia oleh tim penerjemah resmi SabatKu dari sumber resmi InVerse (Adventech).",
+  "startDate": "2026-12-27",
+  "endDate": "2027-03-27",
+  "cover": "editions/2027-q1-inverse/assets/cover.jpg",
+  "sourceName": "InVerse · General Conference of Seventh-day Adventists®",
+  "attribution": "Terjemahan Bahasa Indonesia dari publikasi resmi InVerse: Jesus in Apocalyptic Prophecy (2027-01-cq), disiapkan oleh tim penerjemah resmi SabatKu.",
+  "rightsStatement": "Materi disediakan untuk akses publik melalui SabatKu sesuai otorisasi tim penerjemah; hak atas materi sumber tetap pada pemiliknya.",
+  "publicationStatus": "published",
+  "sourceFormat": [
+    "Sumber digital: Adventech API resmi InVerse Bahasa Inggris (2027-01-cq).",
+    "PDF pelajaran 01–13 dan sampul pelajaran menggunakan berkas resmi dari edisi InVerse Bahasa Inggris Adventech (2027-01-cq)."
+  ],
+  "lessonCount": 13,
+  "contributors": [
+    "Tim penerjemah resmi SabatKu"
+  ],
+  "sourceEditionId": "2027-01-cq",
+  "dayOrder": [
+    "sunday",
+    "monday",
+    "tuesday",
+    "wednesday",
+    "thursday",
+    "friday",
+    "sabbath"
+  ],
+  "readingLabels": [
+    "inTro",
+    "inGest",
+    "inTerpret",
+    "inSpect",
+    "inVite",
+    "inSight",
+    "inQuire"
+  ],
+  "lessons": [
+    {
+      "id": "lesson-01",
+      "title": "Tujuan Nubuat",
+      "sourceTitle": "The Purpose of Prophecy",
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
+      "file": "lesson-01/lesson.json"
+    },
+    {
+      "id": "lesson-02",
+      "title": "Memahami Makna Nubuat",
+      "sourceTitle": "Decoding the Prophecies",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-09",
+      "file": "lesson-02/lesson.json"
+    },
+    {
+      "id": "lesson-03",
+      "title": "Dilema Sang Nabi",
+      "sourceTitle": "The Prophet’s Dilemma",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-16",
+      "file": "lesson-03/lesson.json"
+    },
+    {
+      "id": "lesson-04",
+      "title": "Pergumulan di Dalam Jemaat",
+      "sourceTitle": "Problems in the Church",
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-23",
+      "file": "lesson-04/lesson.json"
+    },
+    {
+      "id": "lesson-05",
+      "title": "Hidup di Tengah Ketidakpastian",
+      "sourceTitle": "Living with Uncertainty",
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-30",
+      "file": "lesson-05/lesson.json"
+    },
+    {
+      "id": "lesson-06",
+      "title": "Dasar Prinsip Sehari-Setahun",
+      "sourceTitle": "The Case for the Year-Day Principle",
+      "startDate": "2027-01-31",
+      "endDate": "2027-02-06",
+      "file": "lesson-06/lesson.json"
+    },
+    {
+      "id": "lesson-07",
+      "title": "Yesus Datang Tepat pada Waktunya",
+      "sourceTitle": "Jesus, Right on Time",
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-13",
+      "file": "lesson-07/lesson.json"
+    },
+    {
+      "id": "lesson-08",
+      "title": "Yesus Memulihkan Segala Sesuatu",
+      "sourceTitle": "Jesus Makes Things Right",
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-20",
+      "file": "lesson-08/lesson.json"
+    },
+    {
+      "id": "lesson-09",
+      "title": "Penyataan tentang Yesus",
+      "sourceTitle": "A Revelation of Jesus",
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-27",
+      "file": "lesson-09/lesson.json"
+    },
+    {
+      "id": "lesson-10",
+      "title": "Yesus di Tengah Ketujuh Jemaat",
+      "sourceTitle": "Jesus in the Seven Churches",
+      "startDate": "2027-02-28",
+      "endDate": "2027-03-06",
+      "file": "lesson-10/lesson.json"
+    },
+    {
+      "id": "lesson-11",
+      "title": "Yesus dalam Ketujuh Meterai",
+      "sourceTitle": "Jesus in the Seven Seals",
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-13",
+      "file": "lesson-11/lesson.json"
+    },
+    {
+      "id": "lesson-12",
+      "title": "Yesus dalam Ketujuh Sangkakala",
+      "sourceTitle": "Jesus in the Seven Trumpets",
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-20",
+      "file": "lesson-12/lesson.json"
+    },
+    {
+      "id": "lesson-13",
+      "title": "Yesus sebagai Raja yang Menang",
+      "sourceTitle": "Jesus as Conquering King",
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-27",
+      "file": "lesson-13/lesson.json"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "lesson-09",
+  "title": "Naga Memerangi Gereja Allah pada Akhir Zaman: Bagian 1",
+  "startDate": "2027-02-20",
+  "endDate": "2027-02-26",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-02-20",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Binatang dari Laut",
+      "date": "2027-02-21",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Siapakah yang Sama Seperti Binatang Laut Itu?",
+      "date": "2027-02-22",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Penghinaan Terhadap Allah",
+      "date": "2027-02-23",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Kitab Kehidupan Anak Domba",
+      "date": "2027-02-24",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Pekabaran Peringatan",
+      "date": "2027-02-25",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-02-26",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Kekecewaan yang Menjadi Berkat",
+      "file": "inside-story.md"
+    }
+  ]
+}

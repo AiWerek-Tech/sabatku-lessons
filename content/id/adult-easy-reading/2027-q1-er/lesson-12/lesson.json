@@ -1,0 +1,57 @@
+{
+  "id": "lesson-12",
+  "title": "Pengharapan Kita dalam Kedatangan Kedua Kali",
+  "startDate": "2027-03-13",
+  "endDate": "2027-03-19",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-03-13",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Juruselamat Kita yang Akan Datang",
+      "date": "2027-03-14",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Kedatangan yang Bercahaya Terang dan Mendunia",
+      "date": "2027-03-15",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Karunia yang Penuh Kuasa bagi Umat Allah",
+      "date": "2027-03-16",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Akhir dari Segala Kejahatan",
+      "date": "2027-03-17",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Kembali ke Eden",
+      "date": "2027-03-18",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-03-19",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Suara di Tengah Kegelapan: Bagian 1",
+      "file": "inside-story.md"
+    }
+  ]
+}

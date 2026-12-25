@@ -1,0 +1,60 @@
+{
+  "id": "lesson-02",
+  "title": "Memahami Makna Nubuat",
+  "sourceTitle": "Decoding the Prophecies",
+  "startDate": "2027-01-03",
+  "endDate": "2027-01-09",
+  "readings": [
+    {
+      "key": "sunday",
+      "title": "inTro",
+      "date": "2027-01-03",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "inGest",
+      "date": "2027-01-04",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "inTerpret",
+      "date": "2027-01-05",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "inSpect",
+      "date": "2027-01-06",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "inVite",
+      "date": "2027-01-07",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "inSight",
+      "date": "2027-01-08",
+      "file": "friday.md"
+    },
+    {
+      "key": "sabbath",
+      "title": "inQuire",
+      "date": "2027-01-09",
+      "file": "sabbath.md"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "lesson-pdf",
+      "title": "PDF Pelajaran 02 · Memahami Makna Nubuat (Inggris)",
+      "file": "../../assets/inverse-lesson-02.pdf"
+    }
+  ],
+  "bibleReading": "Daniel 2 & 7",
+  "illustration": "../assets/adventech-cover-02.png"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "lesson-10",
+  "title": "Naga Memerangi Gereja Akhir Zaman Allah: Bagian 2",
+  "startDate": "2027-02-27",
+  "endDate": "2027-03-05",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-02-27",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Binatang dari Bumi",
+      "date": "2027-02-28",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Kedua Binatang Bersatu",
+      "date": "2027-03-01",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Mukjizat dan Kedua Binatang",
+      "date": "2027-03-02",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Patung Binatang dari Laut",
+      "date": "2027-03-03",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Tanda dan Bilangan Itu",
+      "date": "2027-03-04",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-03-05",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Allah Memanggil Namaku: Bagian 1",
+      "file": "inside-story.md"
+    }
+  ]
+}

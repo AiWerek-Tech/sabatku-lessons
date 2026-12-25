@@ -1,0 +1,60 @@
+{
+  "id": "lesson-13",
+  "title": "Yesus sebagai Raja yang Menang",
+  "sourceTitle": "Jesus as Conquering King",
+  "startDate": "2027-03-21",
+  "endDate": "2027-03-27",
+  "readings": [
+    {
+      "key": "sunday",
+      "title": "inTro",
+      "date": "2027-03-21",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "inGest",
+      "date": "2027-03-22",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "inTerpret",
+      "date": "2027-03-23",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "inSpect",
+      "date": "2027-03-24",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "inVite",
+      "date": "2027-03-25",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "inSight",
+      "date": "2027-03-26",
+      "file": "friday.md"
+    },
+    {
+      "key": "sabbath",
+      "title": "inQuire",
+      "date": "2027-03-27",
+      "file": "sabbath.md"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "lesson-pdf",
+      "title": "PDF Pelajaran 13 · Yesus sebagai Raja yang Menang (Inggris)",
+      "file": "../../assets/inverse-lesson-13.pdf"
+    }
+  ],
+  "bibleReading": "Wahyu 19",
+  "illustration": "../assets/adventech-cover-13.png"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "lesson-01",
+  "title": "Beberapa Aturan Penting Alkitab",
+  "startDate": "2026-12-26",
+  "endDate": "2027-01-01",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2026-12-26",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Pandangan Singkat tentang Sejarah Manusia",
+      "date": "2026-12-27",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Yesus dan Kitab Daniel",
+      "date": "2026-12-28",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Menjelaskan Lambang-Lambang",
+      "date": "2026-12-29",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Apa yang Diajarkan Paulus",
+      "date": "2026-12-30",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Semuanya tentang Yesus",
+      "date": "2026-12-31",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-01-01",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Doa untuk Seorang Anak",
+      "file": "inside-story.md"
+    }
+  ]
+}

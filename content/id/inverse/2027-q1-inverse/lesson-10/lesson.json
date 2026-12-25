@@ -1,0 +1,60 @@
+{
+  "id": "lesson-10",
+  "title": "Yesus di Tengah Ketujuh Jemaat",
+  "sourceTitle": "Jesus in the Seven Churches",
+  "startDate": "2027-02-28",
+  "endDate": "2027-03-06",
+  "readings": [
+    {
+      "key": "sunday",
+      "title": "inTro",
+      "date": "2027-02-28",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "inGest",
+      "date": "2027-03-01",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "inTerpret",
+      "date": "2027-03-02",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "inSpect",
+      "date": "2027-03-03",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "inVite",
+      "date": "2027-03-04",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "inSight",
+      "date": "2027-03-05",
+      "file": "friday.md"
+    },
+    {
+      "key": "sabbath",
+      "title": "inQuire",
+      "date": "2027-03-06",
+      "file": "sabbath.md"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "lesson-pdf",
+      "title": "PDF Pelajaran 10 · Yesus di Tengah Ketujuh Jemaat (Inggris)",
+      "file": "../../assets/inverse-lesson-10.pdf"
+    }
+  ],
+  "bibleReading": "Wahyu 2–3",
+  "illustration": "../assets/adventech-cover-10.png"
+}

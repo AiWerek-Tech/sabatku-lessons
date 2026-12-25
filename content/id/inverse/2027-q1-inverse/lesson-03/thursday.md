@@ -1,0 +1,17 @@
+## Jawabannya
+
+Pertanyaan menggugah dalam Daniel 8:13, yang diajukan oleh “seorang kudus,” besar kemungkinan sudah berkecamuk pula dalam benak Daniel sendiri. Lagi pula, binatang keempat yang melambangkan Roma itulah yang paling menyita perhatiannya dalam penglihatan Daniel 7: “Kemudian aku ingin mendapat kepastian tentang binatang yang keempat ... dan tentang kesepuluh tanduk yang ada di kepalanya, dan tentang tanduk yang lain, yakni yang tumbuh kemudian dan yang di depannya tiga tanduk telah jatuh” (Dan. 7:19, 20). Sangat masuk akal jika ia merasa cemas dan ingin memahami rentang waktu serta sepak terjang kuasa yang dilambangkan oleh tanduk kecil itu.
+
+Mengingat kuasa antikristus yang besar tidak akan dimusnahkan hingga Kedatangan Kedua kali (2 Tes. 2:8), memberikan jawaban langsung tentang berapa lama Roma akan menganiaya kebenaran dan umat Allah sama saja dengan membocorkan kapan dunia akan berakhir. Padahal, bahkan Yesus sendiri tidak memberitahukan kepada para murid kapan Ia akan kembali (Mat. 24:36). Karena itu, sangat masuk akal bila jawaban yang terdengar sederhana di telinga Daniel—“Sampai lewat dua ribu tiga ratus petang dan pagi”—disertai penegasan lanjutan, “lalu tempat kudus itu akan dipulihkan dalam keadaan yang wajar” (Dan. 8:14). Kita dapat memaklumi jika William Miller sempat luput menangkap batasan pada jawaban tersebut. Bagaimanapun, dalam Daniel 2, penghakiman dan Kedatangan Kedua kali tidak tampak sebagai dua peristiwa terpisah. Dalam Daniel 7, barulah terlihat perbedaan halus antara saat “keadilan diberikan kepada orang-orang kudus” dan “waktunya tiba orang-orang kudus memegang pemerintahan” (Dan. 7:22). Melihat ke belakang sekarang, jauh lebih masuk akal untuk memahami bahwa akhir masa 2.300 petang dan pagi menandai dimulainya penghakiman—sebuah proses yang kelak berpuncak pada Kedatangan Kedua kali.
+
+Kita akan mendalami lebih jauh garis waktu 2.300 hari dan makna penyucian Bait Suci dalam pelajaran-pelajaran berikutnya. Namun, jangan sampai kita melewatkan betapa dalamnya penglihatan-penglihatan ini mengguncang batin Daniel. Di akhir pasal 7, Daniel menulis, “Pikiran-pikiranku sangat menggelisahkan aku, dan aku menjadi pucat; tetapi aku menyimpan hal itu dalam ingatanku” (Dan. 7:28). Seusai menerima penglihatan 2.300 petang dan pagi, ia menggambarkan dirinya jauh lebih terguncang: “Maka aku, Daniel, lelah dan jatuh sakit beberapa hari lamanya; kemudian bangunlah aku dan melakukan pula urusan raja. Aku tercengang-cengang tentang penglihatan itu, tetapi tidak seorang pun yang memahaminya” (Dan. 8:27). Sungguh berat bagi Daniel menyaksikan dalam penglihatan betapa kejamnya permusuhan yang harus ditanggung umat Allah. Mungkin Daniel juga menyadari bahwa sejarah dunia masih akan berlangsung jauh lebih lama daripada yang ia kira. Daniel menyimpan begitu banyak pertanyaan tentang masa depan. Tampaknya, jawaban yang ia terima tidak selalu mudah dipahami maupun diterima.
+
+Kisah Daniel mengajarkan pentingnya tetap memercayai Allah sekalipun kita hidup dengan pertanyaan-pertanyaan yang belum terjawab dalam pikiran kita. Tidak semua jawaban datang seketika.
+
+**Pertanyaan untuk direnungkan:**
+
+Jika penghakiman adalah kabar baik, mengapa Daniel justru merasa begitu terguncang?
+
+Apakah kita memiliki kepedulian yang sama besarnya seperti Daniel terhadap kesejahteraan umat Allah serta nama baik kebenaran dan gereja-Nya?
+
+Tuliskan jawaban Anda beserta doa pribadi kepada Allah dalam jurnal Anda.

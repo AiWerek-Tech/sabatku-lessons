@@ -1,0 +1,57 @@
+{
+  "id": "lesson-11",
+  "title": "Pekabaran Tiga Malaikat: Wahyu 14:1–12",
+  "startDate": "2027-03-06",
+  "endDate": "2027-03-12",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-03-06",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Sion dan Armagedon",
+      "date": "2027-03-07",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Tanda atau Meterai Allah",
+      "date": "2027-03-08",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Pekabaran Malaikat Pertama",
+      "date": "2027-03-09",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Pekabaran Malaikat Kedua",
+      "date": "2027-03-10",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Pekabaran Malaikat Ketiga",
+      "date": "2027-03-11",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-03-12",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Allah Memanggil Namaku: Bagian 2",
+      "file": "inside-story.md"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+# Catatan EGW — Pelajaran 13: Bersiap Menyambut Penggenapan Akhir Zaman
+
+![Ilustrasi Pelajaran 13](../../assets/illustration-13.png)
+
+## Sabat Petang, 20 Maret
+
+Para nabi yang menerima penyataan tentang peristiwa-peristiwa besar ini sangat rindu memahami maknanya. Mereka “menyelidiki dan meneliti . . . mereka meneliti saat yang mana dan yang bagaimana yang dimaksudkan oleh Roh Kristus, yang ada di dalam mereka. . . . Kepada mereka telah dinyatakan, bahwa mereka bukan melayani diri mereka sendiri, tetapi melayani kamu dengan segala sesuatu yang telah diberitakan sekarang kepada kamu . . . yaitu hal-hal yang ingin diketahui oleh malaikat-malaikat” (1 Petrus 1:10–12).
+
+Bagi kita yang berdiri tepat di ambang penggenapannya, betapa mendalam makna dan betapa hidup perhatian kita terhadap gambaran mengenai hal-hal yang akan datang—peristiwa-peristiwa yang sejak orang tua pertama kita melangkah meninggalkan Eden telah dinantikan dan ditunggu, dirindukan dan didoakan oleh anak-anak Allah! . . .
+
+Dari bangkit dan runtuhnya bangsa-bangsa sebagaimana dijelaskan dalam lembaran Kitab Suci, mereka perlu belajar betapa tidak berharganya kemuliaan lahiriah dan duniawi semata. Babel, dengan segala kuasa dan kemegahannya—yang tandingannya tidak pernah lagi disaksikan dunia kita sesudahnya, kuasa dan kemegahan yang bagi manusia pada masa itu tampak begitu kokoh dan kekal—betapa tuntas ia telah berlalu! Seperti “bunga rumput” ia telah lenyap. Demikian pula lenyap segala sesuatu yang tidak berlandaskan Allah. Hanya apa yang terikat pada maksud-Nya dan mencerminkan tabiat-Nya yang dapat bertahan. Prinsip-prinsip-Nya adalah satu-satunya hal yang tetap teguh yang dikenal dunia kita.
+
+Kebenaran-kebenaran besar inilah yang perlu dipelajari oleh kaum tua maupun kaum muda. Kita perlu mempelajari bekerjanya maksud Allah dalam sejarah bangsa-bangsa dan dalam penyataan hal-hal yang akan datang, supaya kita dapat menilai dengan tepat nilai sejati dari perkara yang kelihatan dan yang tidak kelihatan; supaya kita dapat memahami apa tujuan hidup yang sejati; supaya, dengan memandang perkara-perkara duniawi dalam terang kekekalan, kita dapat mempergunakannya untuk tujuan yang paling benar dan paling mulia. Dengan demikian, sambil mempelajari di sini prinsip-prinsip kerajaan-Nya dan menjadi warga serta rakyatnya, kita dapat dipersiapkan pada saat kedatangan-Nya untuk masuk bersama Dia mewarisinya.
+
+Hari itu sudah dekat. Untuk pelajaran yang harus dipelajari, pekerjaan yang harus diselesaikan, dan pengubahan tabiat yang harus terwujud, waktu yang tersisa hanyalah rentang yang teramat singkat.—Education, hlm. 183, 184.
+
+Dalam memproklamasikan kebenaran Injil yang kekal kepada setiap bangsa, suku, bahasa, dan kaum, gereja Allah di bumi dewasa ini sedang menggenapi nubuatan kuno, “Israel akan berkembang dan berbunga dan memenuhi seluruh muka bumi dengan buah-buahnya.”
+
+Para pengikut Yesus, bekerja sama dengan makhluk-makhluk surgawi, dengan cepat menjangkau daerah-daerah tandus di bumi; dan sebagai hasil jerih lelah mereka, panen melimpah jiwa-jiwa yang berharga sedang bertumbuh. Hari ini, tidak seperti masa sebelumnya, penyebaran kebenaran Alkitab melalui gereja yang dikuduskan membawa kepada anak-anak manusia berkat-berkat yang telah dibayangkan berabad-abad silam dalam janji kepada Abraham dan seluruh Israel—kepada gereja Allah di bumi pada segala zaman—“Aku akan memberkati engkau, . . . dan engkau akan menjadi berkat.”
+
+Janji berkat ini seharusnya telah menemukan penggenapan yang luas sepanjang abad-abad sesudah kembalinya bangsa Israel dari negeri pembuangan mereka. Maksud Allah ialah agar seluruh bumi dipersiapkan bagi kedatangan Kristus yang pertama, sama seperti hari ini jalan sedang dipersiapkan bagi Kedatangan Kedua kali-Nya. Pada akhir tahun-tahun pembuangan yang merendahkan itu, Allah dengan penuh rahmat memberikan jaminan kepada umat-Nya Israel melalui Zakharia: “Aku kembali kepada Sion. . . . Aku akan menjadi Allah mereka dalam kesetiaan dan kebenaran.” . . . Sungguh kaya pahala, baik jasmani maupun rohani, yang dijanjikan kepada mereka yang mempraktikkan prinsip-prinsip kebenaran ini.—Prophets and Kings, hlm. 703, 704.
+
+## Minggu, 21 Maret
+
+### Suatu Undangan
+
+Ketika menguraikan tugas pekerjaan Roh Kudus kepada para murid-Nya, Yesus berusaha menanamkan dalam diri mereka sukacita dan pengharapan yang memenuhi hati-Nya sendiri. Ia bersukacita karena pertolongan berlimpah yang telah disediakan-Nya bagi gereja-Nya. Roh Kudus merupakan karunia tertinggi di antara segala karunia yang dapat dimohonkan-Nya dari Bapa-Nya demi pengangkatan umat-Nya. Roh itu diberikan sebagai kuasa yang melahirkan kembali, dan tanpa Dia pengorbanan Kristus tidak akan membawa hasil. Kuasa kejahatan telah menguat selama berabad-abad, dan ketundukan manusia kepada perhambaan Setan sungguh mencengangkan. Dosa hanya dapat dilawan dan dikalahkan melalui kuasa dahsyat Pribadi Ketiga dari Keallahan, yang datang bukan dengan tenaga yang dikurangi, melainkan dalam kepenuhan kuasa Ilahi. Rohlah yang menjadikan efektif apa yang telah dikerjakan oleh Penebus dunia. Oleh Rohlah hati dimurnikan. Melalui Roh, orang percaya menjadi ambil bagian dalam kodrat Ilahi. Kristus telah mengaruniakan Roh-Nya sebagai kuasa Ilahi untuk mengalahkan segala kecenderungan jahat, baik yang diwarisi maupun yang dibiasakan, serta menanamkan tabiat-Nya sendiri ke dalam gereja-Nya.
+
+“Apabila Ia, yaitu Roh Kebenaran, datang, Ia akan menginsafkan dunia akan dosa, kebenaran, dan penghakiman.” Pemberitaan firman tidak akan berdaya guna tanpa kehadiran dan pertolongan Roh Kudus yang terus-menerus. Dialah satu-satunya guru kebenaran Ilahi yang berdaya ubah. Hanya apabila kebenaran disertai oleh Roh masuk ke dalam hati, barulah kebenaran itu menghidupkan hati nurani atau mengubah kehidupan. Seseorang mungkin mampu memaparkan bunyi harfiah Firman Allah, ia mungkin hafal seluruh perintah dan janjinya; tetapi kecuali Roh Kudus meneguhkan kebenaran itu ke dalam hati, tidak ada jiwa yang akan jatuh ke atas Batu Karang itu dan dihancurkan. Sebanyak apa pun pendidikan, sebesar apa pun keunggulan, tidak dapat menjadikan seseorang saluran terang tanpa kerja sama Roh Allah. Penaburan benih Injil tidak akan berhasil kecuali benih itu dihidupkan oleh embun surga. Sebelum satu kitab Perjanjian Baru pun ditulis, sebelum satu khotbah Injil pun disampaikan sesudah kenaikan Kristus, Roh Kudus dicurahkan atas para rasul yang sedang berdoa. Kemudian kesaksian musuh-musuh mereka adalah, “Kamu telah memenuhi Yerusalem dengan ajaranmu.” Kisah Para Rasul 5:28.
+
+Kristus telah menjanjikan karunia Roh Kudus kepada gereja-Nya, dan janji itu berlaku bagi kita sama seperti bagi para murid yang mula-mula. Namun seperti setiap janji lainnya, janji itu diberikan dengan syarat. Ada banyak orang yang percaya dan mengaku menuntut janji Tuhan; mereka berbicara tentang Kristus dan tentang Roh Kudus, tetapi tidak menerima manfaat apa pun. Mereka tidak menyerahkan jiwa untuk dituntun dan dikendalikan oleh kuasa Ilahi. Kita tidak dapat mempergunakan Roh Kudus; Rohlah yang harus mempergunakan kita. Melalui Roh, Allah bekerja di dalam umat-Nya “baik kemauan maupun pekerjaan menurut kerelaan-Nya.” Filipi 2:13. Namun banyak orang tidak mau tunduk kepada hal ini. Mereka ingin mengatur diri mereka sendiri. Itulah sebabnya mereka tidak menerima karunia surgawi itu. Hanya kepada mereka yang menanti-nantikan Allah dengan rendah hati, yang berjaga-jaga menantikan pimpinan dan kasih karunia-Nya, Roh itu diberikan. Kuasa Allah menantikan permohonan dan penerimaan mereka. Berkat yang dijanjikan ini, bila diterima dengan iman, membawa serta segala berkat lainnya. Berkat itu dikaruniakan menurut kekayaan kasih karunia Kristus, dan Ia siap memenuhi setiap jiwa sesuai dengan kesanggupannya untuk menerima.—The Desire of Ages, hlm. 671, 672.
+
+## Senin, 22 Maret
+
+### Menjawab Undangan Itu
+
+Yesus memandang orang-orang yang menderita dan berbeban berat, mereka yang harapannya telah pupus dan yang berusaha meredakan kerinduan jiwa dengan kesenangan duniawi, lalu Ia mengundang semua orang untuk menemukan kelegaan di dalam diri-Nya.
+
+Dengan penuh kelembutan Ia memanggil orang-orang yang letih bekerja, “Pikullah kuk yang Kupasang dan belajarlah pada-Ku, karena Aku lemah lembut dan rendah hati dan jiwamu akan mendapat ketenangan.” Matius 11:29.
+
+Melalui perkataan ini, Kristus berbicara kepada setiap umat manusia. Disadari ataupun tidak, semua orang letih lesu dan berbeban berat. Semua terbebani oleh tanggungan yang hanya dapat disingkirkan oleh Kristus. Beban terberat yang kita pikul adalah beban dosa. Sekiranya kita dibiarkan memikul beban itu sendiri, beban itu akan meremukkan kita. Namun Pribadi yang Tidak Berdosa itu telah menggantikan tempat kita. “TUHAN telah menimpakan kepadanya kejahatan kita sekalian.” Yesaya 53:6.
+
+Ia telah memikul beban kesalahan kita. Ia akan mengangkat beban itu dari bahu kita yang letih. Ia akan memberi kita kelegaan. Beban kekhawatiran dan kesedihan juga akan ditanggung-Nya. Ia mengundang kita untuk menyerahkan segala kekhawatiran kita kepada-Nya, sebab Ia membawa kita di dalam hati-Nya.
+
+Saudara Sulung umat manusia berada di sisi takhta yang kekal. Ia memandang setiap jiwa yang mengarahkan wajahnya kepada-Nya sebagai Juruselamat. Ia tahu dari pengalaman-Nya sendiri apa kelemahan manusia, apa kebutuhan kita, dan di mana letak kekuatan pencobaan yang kita hadapi; sebab Ia “telah dicobai dalam segala hal sama seperti kita, hanya tidak berbuat dosa.” Ibrani 4:15. Ia menjaga engkau, hai anak Allah yang gemetar. Apakah engkau dicobai? Ia akan melepaskan. Apakah engkau lemah? Ia akan menguatkan. Apakah engkau tidak mengerti? Ia akan menerangi. Apakah engkau terluka? Ia akan menyembuhkan. Tuhan “menentukan jumlah bintang-bintang”; namun Ia juga “menyembuhkan orang-orang yang patah hati dan membalut luka-luka mereka.” Mazmur 147:4, 3.
+
+Apa pun kecemasan dan pencobaanmu, bentangkanlah perkaramu di hadapan Tuhan. Rohmu akan diteguhkan untuk bertahan. Jalan akan dibukakan bagimu untuk terlepas dari kebingungan dan kesulitan. Semakin engkau menyadari kelemahan dan ketidakberdayaan dirimu sendiri, semakin kuatlah engkau di dalam kekuatan-Nya. Semakin berat bebanmu, semakin indah kelegaan yang engkau nikmati ketika menyerahkannya kepada Penanggung Bebanmu.
+
+Keadaan dapat memisahkan sahabat-sahabat; gelombang lautan luas yang bergelora dapat membentang di antara kita dan mereka. Namun tidak ada keadaan ataupun jarak yang dapat memisahkan kita dari Juruselamat. Di mana pun kita berada, Ia ada di sebelah kanan kita untuk menopang, memelihara, meneguhkan, dan menghibur. Lebih besar daripada kasih seorang ibu kepada anaknya ialah kasih Kristus bagi umat tebusan-Nya. Sungguh menjadi hak istimewa kita untuk beristirahat di dalam kasih-Nya, dan berkata, “Aku akan percaya kepada-Nya, karena Ia telah menyerahkan hidup-Nya bagiku.”
+
+Kasih manusia dapat berubah, tetapi kasih Kristus tidak mengenal perubahan. Ketika kita berseru kepada-Nya memohon pertolongan, tangan-Nya terulur untuk menyelamatkan.—The Ministry of Healing, hlm. 71, 72.
+
+## Selasa, 23 Maret
+
+### Selaras dengan Allah
+
+Tidak seorang pun dari para rasul maupun para nabi pernah mengaku dirinya tanpa dosa. Pria dan wanita yang telah hidup paling dekat dengan Allah, yang rela mengorbankan nyawa sendiri daripada dengan sengaja melakukan perbuatan yang salah, yang telah dimuliakan Allah dengan terang dan kuasa Ilahi, telah mengakui sifat mereka yang berdosa. Mereka tidak menaruh percaya pada hal-hal lahiriah, tidak mengandalkan kebenaran mereka sendiri, melainkan percaya sepenuhnya kepada kebenaran Kristus.
+
+Demikian pula halnya dengan semua orang yang memandang Kristus. Semakin dekat kita datang kepada Yesus, dan semakin jelas kita melihat kemurnian tabiat-Nya, semakin jelas pula kita melihat betapa dahsyatnya sifat dosa, dan semakin berkurang keinginan kita untuk meninggikan diri sendiri. Akan ada kerinduan jiwa yang terus-menerus mencari Allah, pengakuan dosa yang sungguh-sungguh dan menyayat hati secara terus-menerus, serta perendahan hati di hadapan-Nya. Pada setiap langkah kemajuan dalam pengalaman Kristen kita, pertobatan kita akan semakin mendalam. Kita akan menyadari bahwa kecukupan kita hanyalah di dalam Kristus semata dan akan menjadikan pengakuan rasul itu sebagai pengakuan kita sendiri: “Aku tahu, bahwa di dalam aku, yaitu di dalam aku sebagai manusia, tidak ada sesuatu yang baik.” “Aku sekali-kali tidak mau bermegah, selain dalam salib Tuhan kita Yesus Kristus, sebab olehnya dunia telah disalibkan bagiku dan aku bagi dunia” (Roma 7:18; Galatia 6:14).
+
+Biarlah para malaikat pencatat menuliskan sejarah pergumulan dan pertarungan suci umat Allah; biarlah mereka mencatat doa-doa dan air mata mereka; tetapi janganlah Allah dipermalukan oleh pernyataan dari bibir manusia, “Aku tidak berdosa; aku kudus.” Bibir yang disucikan tidak akan pernah mengucapkan kata-kata congkak seperti itu. . . .
+
+Biarlah mereka yang merasa terdorong untuk membuat pengakuan kekudusan yang tinggi memandang ke dalam cermin hukum Allah. Ketika mereka melihat tuntutannya yang begitu luas, dan memahami pekerjaannya sebagai penguji pikiran serta niat hati, mereka tidak akan membanggakan ketanpadosaan. “Jika kita,” kata Yohanes, tanpa memisahkan dirinya dari saudara-saudaranya, “berkata, bahwa kita tidak berdosa, maka kita menipu diri kita sendiri dan kebenaran tidak ada di dalam kita.” “Jika kita berkata, bahwa kita tidak ada berbuat dosa, maka kita membuat Dia menjadi pendusta dan firman-Nya tidak ada di dalam kita” (1 Yohanes 1:10). . . .
+
+Jika kita tinggal di dalam Kristus, jika kasih Allah berdiam di dalam hati, maka perasaan kita, pikiran kita, dan tindakan kita akan selaras dengan kehendak Allah. Hati yang disucikan selaras dengan ketetapan-ketetapan hukum Allah.—The Acts of the Apostles, hlm. 561–563.
+
+## Rabu, 24 Maret
+
+### Bertumbuh di dalam Kristus
+
+Aku memiliki kerinduan yang terus-menerus agar Kristus dibentuk di dalam diriku, yaitu pengharapan akan kemuliaan. Aku rindu dihiasi setiap hari dengan kelemahlembutan dan kerendahan hati Kristus, bertumbuh dalam kasih karunia dan dalam pengenalan akan Yesus Kristus sampai mencapai tingkat pertumbuhan yang penuh di dalam Kristus Yesus. Sebagai seorang pribadi, melalui kasih karunia yang dikaruniakan kepadaku oleh Yesus Kristus, aku harus memelihara kesehatan jiwaku sendiri dengan menjaganya tetap menjadi saluran Ilahi yang mengalirkan kasih karunia, kasih, kesabaran, dan kelemahlembutan-Nya ke dunia. Inilah kewajibanku, dan demikian pula kewajiban setiap anggota gereja yang mengaku sebagai putra atau putri Allah.
+
+Tuhan Yesus telah menjadikan gereja-Nya tempat penyimpanan kebenaran suci. Ia telah mempercayakan kepadanya pekerjaan melaksanakan maksud dan rencana-Nya untuk menyelamatkan jiwa-jiwa yang telah menerima perhatian-Nya yang sedemikian besar dan kasih-Nya yang tiada terukur. Bagaikan matahari bagi dunia kita, Ia terbit di tengah kegelapan moral—Surya Kebenaran. Ia berfirman tentang diri-Nya sendiri, “Akulah terang dunia” (Yohanes 8:12). Ia berfirman kepada para pengikut-Nya, “Kamu adalah terang dunia” (Matius 5:14). . . . Dengan memantulkan gambar Yesus Kristus, melalui keindahan dan kekudusan tabiat mereka, melalui penyangkalan diri yang terus-menerus serta pemisahan diri dari segala berhala, besar maupun kecil, mereka menyatakan bahwa mereka telah belajar di sekolah Kristus.
+
+Kitab Suci mengatakan tentang Kristus bahwa kemurahan tercurah pada bibir-Nya supaya Ia “tahu memberi semangat baru kepada orang yang letih lesu” (Mazmur 45:2; Yesaya 50:4). Dan Tuhan berpesan kepada kita, “Hendaklah kata-katamu senantiasa penuh kasih” (Kolose 4:6) “supaya mereka yang mendengarnya, beroleh kasih karunia” (Efesus 4:29).
+
+Dalam berupaya menegur atau memperbaiki orang lain, kita harus berhati-hati dengan kata-kata kita. Kata-kata itu akan menjadi bau kehidupan yang menghidupkan atau bau kematian yang mematikan. . . . Semua orang yang membela prinsip-prinsip kebenaran perlu menerima minyak kasih surgawi. Dalam segala keadaan, teguran harus disampaikan dengan kasih. Maka perkataan kita akan memperbaiki dan bukan membangkitkan amarah. Kristus melalui Roh Kudus-Nya akan menyediakan daya dan kuasanya. Inilah pekerjaan-Nya.—God’s Amazing Grace, hlm. 301.
+
+Satu-satunya cara untuk tetap teguh ialah bertumbuh setiap hari dalam kehidupan Ilahi. Iman akan bertambah apabila, ketika berhadapan dengan keraguan dan rintangan, iman itu mengatasinya. Penyucian sejati bersifat progresif. Jika engkau bertumbuh dalam kasih karunia dan pengenalan akan Yesus Kristus, engkau akan memanfaatkan setiap hak istimewa dan kesempatan untuk memperoleh pengetahuan yang lebih dalam mengenai kehidupan dan tabiat Kristus.
+
+Iman kepada Yesus akan bertumbuh seiring engkau semakin mengenal Penebusmu melalui perenungan atas kehidupan-Nya yang tak bercela dan kasih-Nya yang tak terbatas. Engkau tidak dapat lebih mempermalukan Allah daripada mengaku sebagai murid-Nya sementara engkau menjaga jarak dari-Nya dan tidak diberi makan serta dipelihara oleh Roh Kudus-Nya. . . .
+
+Selama kita terus mengarahkan pandangan kita kepada Dia yang memimpin kita dalam iman dan yang membawa iman kita itu kepada kesempurnaan, kita akan aman. Namun kasih sayang kita harus tertuju kepada perkara-perkara yang di atas, bukan kepada perkara-perkara yang di bumi. Oleh iman kita harus naik semakin tinggi lagi dalam mencapai kebajikan-kebajikan Kristus. Dengan merenungkan keindahan-Nya yang tiada tara setiap hari, kita harus semakin bertumbuh menjadi serupa dengan gambar-Nya yang mulia. Selama kita hidup dalam persekutuan dengan Surga seperti ini, sia-sialah Setan memasang jeratnya bagi kita.—God’s Amazing Grace, hlm. 284.
+
+## Kamis, 25 Maret
+
+### Hidup Sesuai dengan Iman (Kej. 5:18–24)
+
+Teruslah belajar dari Yesus, teruslah bertambah dalam iman, dan bertumbuh dalam kasih karunia serta pengenalan akan kebenaran. Kita sedang melakukan suatu pekerjaan besar, dan Tuhan adalah Penolong kita, Tuhan adalah Perisai kita. Ia tidak akan membiarkan ataupun meninggalkan kita. Malaikat-malaikat Allah turut serta dalam pekerjaan memberitakan pekabaran amaran bagi dunia ini. Dari diri kita sendiri kita tidak dapat berbuat apa-apa. Kita selemah air tanpa Roh Tuhan. Kekuatan kita terletak pada bersembunyi di dalam Yesus. Biarlah Kristus tampak sebagai Pribadi yang seluruhnya indah dan yang paling utama di antara selaksa orang.
+
+Sekali lagi aku menasihatimu untuk memelihara dengan baik tempat kediaman yang telah Allah berikan kepadamu. Jangan biarkan dosa berkuasa di dalam tubuhmu yang fana, dan jangan menyia-nyiakan daya jasmani yang telah Allah karuniakan kepadamu, melainkan peliharalah kekuatanmu sambil menaruh seluruh kepercayaanmu kepada Juruselamat yang sempurna. Ia menghendaki engkau menjadi pemenang dan pada akhirnya mengenakan mahkota bertatahkan permata.
+
+Surga, surga yang indah, adalah rumah kekal orang-orang kudus. Kelak kita akan beristirahat. Karena itu, marilah kita menggunakan segala daya kita tanpa menyalahgunakannya, agar Allah dapat melipatgandakan dan menguduskannya serta menjadikannya pelayanan yang paling mulia. Kiranya Tuhan datang sangat dekat kepadamu, . . . dan menganugerahkan pengaruh yang kuat untuk merobohkan kesesatan, takhayul, dan pekerjaan-pekerjaan Setan.
+
+Kita dapat memohon perkara-perkara besar dari Allah dan Ia akan memberikannya kepada kita. Kita akan menjadi kuat di dalam kekuatan-Nya. Engkau akan menerima tentangan dari para pemuka agama ketika engkau menghidupi dan memaparkan kepada orang lain standar tinggi agama Alkitab; hinaan dan ejekan, fitnah dan kebohongan akan mengikutimu. Motivasi, perkataan, dan tindakanmu akan disalahpahami, diputarbalikkan, dan dicela. Namun, jika engkau meneruskan pekerjaan itu tanpa memedulikan perlakuan buruk yang ditujukan kepadamu, jika engkau melakukan yang benar, jika engkau ramah dan sabar, rendah hati, serta berbahagia di dalam Allah, engkau akan memiliki pengaruh. Engkau akan memperoleh simpati dari semua orang yang jujur dan berpikiran sehat.
+
+Berpeganglah erat pada Firman kehidupan, maka badai tentangan akan menghabiskan kekuatannya sendiri oleh amarahnya sendiri lalu mereda. Kegaduhan itu akan sirna. . . . Keselarasan kebenaran akan dilihat, dirasakan, dan ditaati oleh orang-orang yang jujur dan takut akan Allah.—This Day With God, hlm. 60.
+
+Allah menghendaki agar kita secara pribadi berada pada kedudukan yang memungkinkan Ia mencurahkan kasih-Nya ke atas kita. Ia telah menempatkan nilai yang tinggi pada manusia, dan telah menebus kita melalui pengorbanan Anak-Nya yang tunggal, dan kita harus melihat dalam diri sesama kita milik yang telah dibeli dengan darah Kristus. Jika kita saling mengasihi seperti ini, kita akan bertumbuh dalam kasih kepada Allah dan kepada kebenaran. Hati kami berduka melihat betapa sedikitnya kasih yang dipelihara di tengah-tengah kita. Kasih adalah tanaman yang berasal dari surga, dan jika kita ingin agar ia bertumbuh subur di dalam hati kita, kita harus memupuknya setiap hari. Kelembutan, kemurahan hati, kesabaran yang panjang, tidak mudah marah, menutupi segala sesuatu, menanggung segala sesuatu—inilah buah-buah yang tumbuh pada pohon kasih yang berharga itu.—Ye Shall Receive Power, hlm. 76.
+
+## Jumat, 26 Maret
+
+### Bacaan Lanjutan
+
+Christ Triumphant, “The Angel of Revelation 10 Proclaims God’s Last Message,” 29 November, hlm. 340.
+
+God’s Amazing Grace, “Peace Restored,” 8 November, hlm. 320.

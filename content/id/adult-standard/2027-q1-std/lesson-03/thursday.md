@@ -1,8 +1,6 @@
-“Hal itu akan nampak pada hari, bilamana Allah, sesuai dengan Injil yang kuberitakan, akan menghakimi segala sesuatu yang tersembunyi dalam hati manusia, oleh Kristus Yesus” (Rm. 2: 16). Lihat juga Kis. 24: 25).
+“Hal itu akan nampak pada hari, bilamana Allah, sesuai dengan Injil yang kuberitakan, akan menghakimi segala sesuatu yang tersembunyi dalam hati manusia, oleh Kristus Yesus” (Rm. 2: 16). Lihat juga Kis. 24: 25.
 
 Apakah penghakiman dan Injil itu selaras? Bagaimana kita memahami peran penghakiman jika kita dibenarkan karena iman, dan bukan karena melakukan hukum Taurat? (Lihat Rm. 3: 28).
-
-Penghakiman atas orang fasik juga mencakup tahap penyelidikan sebelum pelaksanaan hukuman terakhir. Penyelidikan ini terjadi selama milenium, dan orang-orang yang diselamatkan berpartisipasi di dalamnya (Why. 20: 4). Ini termasuk menjatuhkan penghukuman kepada Iblis dan malaikat-malaikatnya (1 Kor. 6: 2, 3; 2 Ptr. 2: 4). Pada akhir milenium barulah hukuman tersebut dilaksanakan, yaitu kebinasaan orang-orang fasik (Why. 20: 12–15). Pelajarilah ringkasan proses penghakiman berikut ini:
 
 Di dalam Alkitab, Injil dan penghakiman terakhir tidak dapat dipisahkan; pada kenyataannya, Injil mencapai puncaknya pada saat penghakiman. Di antara tujuan dari penghakiman tersebut adalah:
 

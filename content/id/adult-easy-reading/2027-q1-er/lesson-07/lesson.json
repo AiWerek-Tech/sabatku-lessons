@@ -1,0 +1,57 @@
+{
+  "id": "lesson-07",
+  "title": "Matius 24: Khotbah Yesus tentang Akhir Zaman",
+  "startDate": "2027-02-06",
+  "endDate": "2027-02-12",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-02-06",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Yesus dan Masa Depan Umat-Nya",
+      "date": "2027-02-07",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Tanda Terbesar Bahwa Akhir Sudah Dekat",
+      "date": "2027-02-08",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Yerusalem Dihancurkan",
+      "date": "2027-02-09",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Tanda Kedatangan Yesus: Bagian 1",
+      "date": "2027-02-10",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Tanda Kedatangan Kedua Kali: Bagian 2",
+      "date": "2027-02-11",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-02-12",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Kami Belum Siap: Bagian 2",
+      "file": "inside-story.md"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "lesson-12",
+  "title": "Yesus dalam Ketujuh Sangkakala",
+  "sourceTitle": "Jesus in the Seven Trumpets",
+  "startDate": "2027-03-14",
+  "endDate": "2027-03-20",
+  "readings": [
+    {
+      "key": "sunday",
+      "title": "inTro",
+      "date": "2027-03-14",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "inGest",
+      "date": "2027-03-15",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "inTerpret",
+      "date": "2027-03-16",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "inSpect",
+      "date": "2027-03-17",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "inVite",
+      "date": "2027-03-18",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "inSight",
+      "date": "2027-03-19",
+      "file": "friday.md"
+    },
+    {
+      "key": "sabbath",
+      "title": "inQuire",
+      "date": "2027-03-20",
+      "file": "sabbath.md"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "lesson-pdf",
+      "title": "PDF Pelajaran 12 · Yesus dalam Ketujuh Sangkakala (Inggris)",
+      "file": "../../assets/inverse-lesson-12.pdf"
+    }
+  ],
+  "bibleReading": "Wahyu 8–11",
+  "illustration": "../assets/adventech-cover-12.png"
+}

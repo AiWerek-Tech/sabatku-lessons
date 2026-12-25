@@ -1,0 +1,60 @@
+{
+  "id": "lesson-01",
+  "title": "Tujuan Nubuat",
+  "sourceTitle": "The Purpose of Prophecy",
+  "startDate": "2026-12-27",
+  "endDate": "2027-01-02",
+  "readings": [
+    {
+      "key": "sunday",
+      "title": "inTro",
+      "date": "2026-12-27",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "inGest",
+      "date": "2026-12-28",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "inTerpret",
+      "date": "2026-12-29",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "inSpect",
+      "date": "2026-12-30",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "inVite",
+      "date": "2026-12-31",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "inSight",
+      "date": "2027-01-01",
+      "file": "friday.md"
+    },
+    {
+      "key": "sabbath",
+      "title": "inQuire",
+      "date": "2027-01-02",
+      "file": "sabbath.md"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "lesson-pdf",
+      "title": "PDF Pelajaran 01 · Tujuan Nubuat (Inggris)",
+      "file": "../../assets/inverse-lesson-01.pdf"
+    }
+  ],
+  "bibleReading": "Daniel 1 & 2",
+  "illustration": "../assets/adventech-cover-01.png"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "lesson-05",
+  "title": "Hidup di Tengah Ketidakpastian",
+  "sourceTitle": "Living with Uncertainty",
+  "startDate": "2027-01-24",
+  "endDate": "2027-01-30",
+  "readings": [
+    {
+      "key": "sunday",
+      "title": "inTro",
+      "date": "2027-01-24",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "inGest",
+      "date": "2027-01-25",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "inTerpret",
+      "date": "2027-01-26",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "inSpect",
+      "date": "2027-01-27",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "inVite",
+      "date": "2027-01-28",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "inSight",
+      "date": "2027-01-29",
+      "file": "friday.md"
+    },
+    {
+      "key": "sabbath",
+      "title": "inQuire",
+      "date": "2027-01-30",
+      "file": "sabbath.md"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "lesson-pdf",
+      "title": "PDF Pelajaran 05 · Hidup di Tengah Ketidakpastian (Inggris)",
+      "file": "../../assets/inverse-lesson-05.pdf"
+    }
+  ],
+  "bibleReading": "Daniel 9:20–23",
+  "illustration": "../assets/adventech-cover-05.png"
+}

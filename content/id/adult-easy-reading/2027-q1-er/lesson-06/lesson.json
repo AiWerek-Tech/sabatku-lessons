@@ -1,0 +1,57 @@
+{
+  "id": "lesson-06",
+  "title": "Hari Ketika Allah Menghapus Semua Dosa",
+  "startDate": "2027-01-30",
+  "endDate": "2027-02-05",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-01-30",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Rumah Allah di Bumi dan di Surga",
+      "date": "2027-01-31",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Pekerjaan Harian di Kemah Suci",
+      "date": "2027-02-01",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Hari Ketika Allah Menghapus Semua Dosa: Bagian 1",
+      "date": "2027-02-02",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Hari Ketika Allah Menghapus Semua Dosa: Bagian 2",
+      "date": "2027-02-03",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Akhir Zaman dan Penghapusan Semua Dosa",
+      "date": "2027-02-04",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-02-05",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Kami Belum Siap: Bagian 1",
+      "file": "inside-story.md"
+    }
+  ]
+}

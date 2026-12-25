@@ -1,0 +1,21 @@
+{
+  "id": "2027-q1-er",
+  "programId": "adult-easy-reading",
+  "locale": "id",
+  "title": "Janji-Janji yang Penuh Kuasa: Kebenaran Alkitab tentang Masa Depan",
+  "description": "Pelajaran Sekolah Sabat Dewasa Edisi Mudah Dibaca, Triwulan I 2027 (26 Desember 2026 – 26 Maret 2027).",
+  "startDate": "2026-12-26",
+  "endDate": "2027-03-26",
+  "cover": "editions/2027-q1-er/assets/cover.jpg",
+  "sourceName": "General Conference of Seventh-day Adventists®",
+  "attribution": "© 2027 General Conference of Seventh-day Adventists®. Edisi Mudah Dibaca disiapkan oleh Kantor Pedoman Pendalaman Alkitab Dewasa bekerja sama dengan Three Angels Deaf Ministries. Terjemahan bebas Bahasa Indonesia oleh tim penerjemah resmi SabatKu dari sumber resmi Adventech.",
+  "rightsStatement": "Hak cipta dilindungi. Materi ini merupakan terjemahan Bahasa Indonesia oleh tim SabatKu dari sumber resmi Sekolah Sabat dan disediakan untuk akses publik melalui SabatKu.",
+  "publicationStatus": "published",
+  "introductionFile": "introduction.md",
+  "publicationNotesFile": "publication-notes.md",
+  "lessonCount": 13,
+  "contributors": [
+    "Ángel Manuel Rodríguez",
+    "Tim penerjemah resmi SabatKu"
+  ]
+}

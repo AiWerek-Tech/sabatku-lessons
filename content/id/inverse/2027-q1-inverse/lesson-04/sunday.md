@@ -1,0 +1,27 @@
+## Kemurtadan di Dalam Jemaat
+
+**Bacaan pekan ini:** Daniel 9:1–19
+
+![lesson-cover](../assets/adventech-cover-04.png)
+
+Sewaktu saya tumbuh dewasa, pelayanan-pelayanan independen menjamur di kalangan umat Advent. Para pendeta terkemuka—bahkan mantan pemimpin gereja dan mereka yang telah pensiun—begitu piawai menyampaikan berbagai persoalan denominasi Gereja Masehi Advent Hari Ketujuh kepada anggota jemaat. Persoalan-persoalan itu memang tidak sulit ditemukan. Skandal keuangan dan investasi, pertikaian teologis, serta arus keduniawian yang kian merayap di tengah anggota maupun jemaat menyuguhkan bahan sensasional yang seakan tak pernah habis—dan itu bahkan terjadi sebelum media sosial serta layanan streaming video digunakan secara luas. Karena kegigihan mereka mengedarkan buku, selebaran, dan kaset VHS yang menyoroti kesalahan di dalam gereja, pelayanan-pelayanan independen tersebut menuai imbalan besar. Dana dalam jumlah sangat besar mengalir keluar dari jemaat lokal dan konferens untuk menopang para pengkhotbah yang mengaku “setia” itu. Sebagian dari mereka mulai mencap organisasi gereja—bahkan seluruh struktur organisasi gereja—sebagai Babel menurut Alkitab yang darinya Allah memanggil umat-Nya keluar (Why. 18:4). Selama beberapa tahun, pengaruh dan dukungan terhadap mereka tampak melesat tajam.
+
+Memang ada persoalan nyata di dalam gereja, dan beberapa di antaranya perlu disuarakan. Namun, para anggota yang meninggalkan gereja segera menyadari bahwa pelayanan-pelayanan independen beserta lingkaran mereka pun tidak bebas dari masalah—jenis masalahnya berbeda, tetapi tetap saja masalah. Sebagian besar pelayanan itu kini sudah tidak ada lagi, namun suara-suara serupa kembali bermunculan. Para pengecam membanjiri media sosial dan platform video dengan pesan yang menyoroti berbagai persoalan—sebagian memang nyata—di dalam jemaat Allah. Para pengkhotbah yang menganggap dirinya “setia” mengobarkan amarah para pendengarnya lewat potongan berita, klip video, dan dokumentasi tentang ajaran sesat serta kemunafikan. Pesan tersirat di balik semuanya sungguh sulit diabaikan: “Gereja beserta para pemimpinnya hidup dalam kemurtadan, sedangkan aku setia; jadi dukunglah aku, bukan mereka.”
+
+Bukankah umat Allah pada akhir zaman memang dipanggil untuk menyingkapkan dosa? Bukankah “kesaksian yang tegas” dibutuhkan untuk memanggil jemaat kembali kepada kesetiaan menjelang curahan hujan akhir? Ya, keduanya benar. Namun, menunjuk dosa kini menjadi hal yang populer—selama yang ditunjuk adalah dosa orang lain. Tidak ada cara yang lebih cepat untuk menggalang dukungan selain membuat pendengar merasa paling benar dan membangun cara pandang “kita lawan mereka”. Kita senang merasa benar sambil mengumpulkan fakta atau kisah yang menguatkan sudut pandang kita. Kalangan konservatif gemar mendengarkan pengkhotbah konservatif mengecam dosa kalangan liberal. Kalangan liberal menyimak dengan puas para pengkhotbah yang mendaftar dosa kalangan konservatif. Namun, kedua belah pihak sama-sama tidak tahan apabila dosa mereka sendiri ditegur atau disingkapkan; biasanya mereka membalas dengan merendahkan pihak lawan, sehingga lingkaran setan itu terus berputar.
+
+Ketahuilah, Iblis tidak peduli ke parit mana kita terperosok, asal kita jatuh ke dalam parit. Ia tidak memedulikan apakah kita orang yang ramah dan lemah lembut namun berkompromi dengan dosa, ataukah teolog yang cermat, sombong, dan merasa benar sendiri ketika membeberkan dosa serta kekeliruan secara tepat. Masalahnya, dosa ada di kedua parit tersebut.
+
+Kenyataannya, kedua belah pihak—kita semua—memerlukan karya Roh Kudus untuk menyingkapkan dosa dan kekurangan kita sendiri. Kita akan binasa tanpa pengalaman itu. Dan kita tidak akan pernah mengalaminya selama pandangan kita terus terpaku pada dosa orang lain, kegagalan para pemimpin, serta berbagai persoalan di dalam gereja.
+
+Ketika mempelajari Daniel 9, kita mendapati bahwa Daniel sebenarnya sangat bisa menyampaikan pesan kecaman semacam itu, tetapi ia tidak melakukannya. Tentu ada waktu dan tempat bagi teguran dan koreksi. Teladan Daniel tidak meniadakan kebenaran itu, melainkan menantang kita untuk memiliki sikap bertobat, rendah hati, dan bersedia mengoreksi diri sebelum melangkah menegur orang lain. Sebagaimana sabda Yesus: “Mengapakah engkau melihat selumbar di mata saudaramu, sedangkan balok di dalam matamu tidak engkau ketahui? Bagaimanakah engkau dapat berkata kepada saudaramu: Biarlah aku mengeluarkan selumbar itu dari matamu, padahal ada balok di dalam matamu. Hai orang munafik, keluarkanlah dahulu balok dari matamu, maka engkau akan melihat dengan jelas untuk mengeluarkan selumbar itu dari mata saudaramu” (Mat. 7:3–5). Singkatnya, gereja hari ini membutuhkan lebih banyak pribadi seperti Daniel—orang-orang yang menyampaikan teguran dengan penuh doa dan kehati-hatian, bukan dengan tergesa-gesa atau demi menghimpun pengikut.
+
+### inScribe
+
+Tuliskan kembali Daniel 9:4–11 dari terjemahan Alkitab pilihan Anda. Bacalah juga bagian lain dari doa Daniel (Dan. 9:4–19). Ringkaslah isi doa Daniel kepada Allah. Sikap hati seperti apa yang terpancar melalui kata-katanya?
+
+- Lingkari kata, frasa, atau gagasan yang berulang.
+- Garisbawahi kata atau frasa yang penting dan bermakna bagi Anda.
+- Buatlah tanda panah untuk menghubungkan kata atau frasa yang saling berkaitan.
+
+Wawasan istimewa apa yang tampak dari keseluruhan tanda yang Anda buat?

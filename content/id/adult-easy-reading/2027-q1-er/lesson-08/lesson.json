@@ -1,0 +1,57 @@
+{
+  "id": "lesson-08",
+  "title": "Anak, Gereja, dan Naga: Wahyu 12",
+  "startDate": "2027-02-13",
+  "endDate": "2027-02-19",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "Sabat Petang",
+      "date": "2027-02-13",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Perempuan dan Anak Itu",
+      "date": "2027-02-14",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Anak Itu dan Naga",
+      "date": "2027-02-15",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Peperangan di Surga",
+      "date": "2027-02-16",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Perempuan dan Naga Itu",
+      "date": "2027-02-17",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Naga dan Keturunan Perempuan Lainnya",
+      "date": "2027-02-18",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pemikiran Tambahan",
+      "date": "2027-02-19",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Kabar Baik di Guinea Khatulistiwa",
+      "file": "inside-story.md"
+    }
+  ]
+}
