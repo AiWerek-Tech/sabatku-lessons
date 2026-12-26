@@ -84,15 +84,20 @@
       "source": {
         "id": "hope-sabbath-school",
         "name": "Hope Sabbath School",
-        "url": null
+        "url": "https://sabbath-school.adventech.io/api/v2/en/quarterlies/2027-01/lessons/12/days/hope-ss/read/index.json"
       },
       "editorialType": "translation",
-      "translationTeam": null,
-      "attribution": null,
-      "rightsStatement": null,
-      "publicationStatus": "draft",
+      "translationTeam": "Tim penerjemah resmi SabatKu",
+      "attribution": "Sumber: Hope Sabbath School Outline, Triwulan I 2027, Pelajaran 12 (Adventech).",
+      "rightsStatement": "Diterjemahkan ke Bahasa Indonesia oleh tim penerjemah resmi SabatKu untuk akses publik. Hak cipta materi sumber tetap pada pemegangnya.",
+      "publicationStatus": "published",
       "revision": 1,
-      "formats": []
+      "formats": [
+        {
+          "mediaType": "text/markdown",
+          "file": "hope-outline/content.md"
+        }
+      ]
     },
     {
       "id": "adult-supplement:id:2027-q1:lesson-12:talking-points-outline",

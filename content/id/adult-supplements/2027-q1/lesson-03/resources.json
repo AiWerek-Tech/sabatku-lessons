@@ -84,15 +84,20 @@
       "source": {
         "id": "hope-sabbath-school",
         "name": "Hope Sabbath School",
-        "url": null
+        "url": "https://sabbath-school.adventech.io/api/v2/en/quarterlies/2027-01/lessons/03/days/hope-ss/read/index.json"
       },
       "editorialType": "translation",
-      "translationTeam": null,
-      "attribution": null,
-      "rightsStatement": null,
-      "publicationStatus": "draft",
+      "translationTeam": "Tim penerjemah resmi SabatKu",
+      "attribution": "Sumber: Hope Sabbath School Outline, Triwulan I 2027, Pelajaran 3 (Adventech).",
+      "rightsStatement": "Diterjemahkan ke Bahasa Indonesia oleh tim penerjemah resmi SabatKu untuk akses publik. Hak cipta materi sumber tetap pada pemegangnya.",
+      "publicationStatus": "published",
       "revision": 1,
-      "formats": []
+      "formats": [
+        {
+          "mediaType": "text/markdown",
+          "file": "hope-outline/content.md"
+        }
+      ]
     },
     {
       "id": "adult-supplement:id:2027-q1:lesson-03:talking-points-outline",
@@ -111,15 +116,20 @@
       "source": {
         "id": "talking-points",
         "name": "Talking Points",
-        "url": null
+        "url": "https://sabbath-school-pdf.adventech.io/pdf/en/2027-01/4ca5b47f257851501fe18508d6f27d55c69a6ba0ac3708dada06f5610aef074d/4ca5b47f257851501fe18508d6f27d55c69a6ba0ac3708dada06f5610aef074d.pdf"
       },
       "editorialType": "translation",
-      "translationTeam": null,
-      "attribution": null,
-      "rightsStatement": null,
-      "publicationStatus": "draft",
+      "translationTeam": "Tim penerjemah resmi SabatKu",
+      "attribution": "Sumber: Talking Points Outline (Michigan Conference SSPM), Triwulan I 2027, Pelajaran 3 (Adventech).",
+      "rightsStatement": "Diterjemahkan ke Bahasa Indonesia oleh tim penerjemah resmi SabatKu untuk akses publik. Hak cipta materi sumber tetap pada pemegangnya.",
+      "publicationStatus": "published",
       "revision": 1,
-      "formats": []
+      "formats": [
+        {
+          "mediaType": "text/markdown",
+          "file": "talking-points-outline/content.md"
+        }
+      ]
     }
   ]
 }
