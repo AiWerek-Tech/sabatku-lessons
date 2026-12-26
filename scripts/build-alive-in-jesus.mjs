@@ -244,10 +244,10 @@ export async function buildAliveInJesus(sourceRoot, outputRoot, { includeDrafts 
           if (!value.lesson.id.startsWith('unit-resource-')) continue;
           for (const {content} of value.readings) {
             for (const line of content.split('\n')) {
-              const link = line.trim().match(/^\[♫\s+.+?\]\((https:\/\/sabbath-school-resources-assets\.adventech\.io\/en\/aij\/[^)]+\.mp3(?:\?[^)]*)?)\)$/i);
+              const link = line.trim().match(/^\[♫\s+.+?\]\((https:\/\/(?:sabbath-school-resources-assets\.adventech\.io\/(?:en|in|id)\/aij\/|aiwerek-tech\.github\.io\/sabatku-lessons\/)[^)]+\.mp3(?:\?[^)]*)?)\)$/i);
               if (!link) continue;
               const file = path.basename(new URL(link[1]).pathname);
-              const week = file.match(/^(?:(?:KD|PR)-)?(\d{1,2})(?:-[a-z0-9-]+)?\.mp3$/i)?.[1];
+              const week = file.match(/^(?:(?:KD|PR|BG|JR|TN|YT)(?:-[A-Z0-9]+)*-)?(\d{1,2})(?:-[a-z0-9-]+)?\.mp3$/i)?.[1];
               if (week) audio.set(link[1], {week:Number(week), line:line.trim()});
             }
           }

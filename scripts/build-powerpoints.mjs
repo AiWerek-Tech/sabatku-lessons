@@ -16,8 +16,8 @@ export async function buildPowerpoints(sourceRoot,outputRoot) {
     const dir=path.join(root,folder.name),edition=await json(path.join(dir,'edition.json'));
     if(edition.publicationStatus!=='published') continue;
     assert(edition.id===folder.name && /^\d{4}-q[1-4]-pp$/.test(edition.id) && edition.programId==='powerpoints' && edition.locale==='id','Invalid PowerPoints identity');
-    assert(edition.lessons.length===13 && edition.attribution && edition.rightsStatement,'Incomplete PowerPoints edition');
-    assert(edition.theme==='Kasih Karunia Allah Memulihkan Kita' && edition.title.includes(edition.theme),'PowerPoints quarter theme must appear in edition title and metadata');
+    assert([13,14].includes(edition.lessons.length) && edition.attribution && edition.rightsStatement,'Incomplete PowerPoints edition');
+    assert(typeof edition.theme==='string' && edition.theme.trim() && edition.title.includes(edition.theme),'PowerPoints quarter theme must appear in edition title and metadata');
     const lessons=[];
     for(const [number,entry] of edition.lessons.entries()) {
       assert(entry.id===`lesson-${String(number+1).padStart(2,'0')}`,'Invalid PowerPoints lesson sequence');

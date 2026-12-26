@@ -20,14 +20,15 @@ export async function buildRealtimeFaith(sourceRoot,outputRoot) {
     const dir=path.join(root,folder.name),edition=await json(path.join(dir,'edition.json'));
     if(edition.publicationStatus!=='published') continue;
     assert(edition.id===folder.name && /^\d{4}-q[1-4]-rt$/.test(edition.id) && edition.programId==='realtime-faith' && edition.locale==='id','Invalid Real-Time Faith identity');
-    assert(edition.lessons.length===13 && edition.attribution && edition.rightsStatement,'Incomplete Real-Time Faith edition');
+    assert([13,14].includes(edition.lessons.length) && edition.attribution && edition.rightsStatement,'Incomplete Real-Time Faith edition');
     assert(edition.cover===`editions/${edition.id}/assets/cover.jpg`,'Real-Time Faith quarter cover metadata is missing or mismatched');
     const quarterCover=await readFile(path.join(dir,'assets','cover.jpg'));
     assert(quarterCover[0]===0xff && quarterCover[1]===0xd8 && quarterCover[2]===0xff,'Real-Time Faith quarter cover must be a JPEG');
+    const expectedReadingCount=edition.lessons.length*7;
     const review=await json(path.join(dir,'source-review.json'));
-    assert(review.schemaVersion==='realtime-faith-source-review-v1' && review.status==='source-checked' && review.source?.pageCount===26 && /^[a-f0-9]{64}$/.test(review.source?.sha256),'Real-Time Faith source review is missing or incomplete');
-    assert(Array.isArray(review.readings) && review.readings.length===91 && new Set(review.readings.map(item=>item.file)).size===91,'Real-Time Faith source review must cover 91 unique readings');
-    assert(Array.isArray(review.visualActivities) && review.visualActivities.length===16 && new Set(review.visualActivities.map(item=>item.file)).size===16,'Real-Time Faith source worksheets are incomplete');
+    assert(review.schemaVersion==='realtime-faith-source-review-v1' && review.status==='source-checked' && Number.isInteger(review.source?.pageCount) && review.source.pageCount>=edition.lessons.length*2 && /^[a-f0-9]{64}$/.test(review.source?.sha256),'Real-Time Faith source review is missing or incomplete');
+    assert(Array.isArray(review.readings) && review.readings.length===expectedReadingCount && new Set(review.readings.map(item=>item.file)).size===expectedReadingCount,`Real-Time Faith source review must cover ${expectedReadingCount} unique readings`);
+    assert(Array.isArray(review.visualActivities) && new Set(review.visualActivities.map(item=>item.file)).size===review.visualActivities.length,'Real-Time Faith source worksheets are incomplete');
     const reviewedReadings=new Map(review.readings.map(item=>[item.file,item]));
     const visualFiles=new Set();
     for(const visual of review.visualActivities) {

@@ -296,7 +296,7 @@ async function main() {
     const lessonFolders = (await readdir(editionDir, { withFileTypes: true }))
       .filter(entry => entry.isDirectory() && /^lesson-\d{2}$/.test(entry.name))
       .sort((a, b) => a.name.localeCompare(b.name));
-    assert(lessonFolders.length === 13, `${edition.id}: exactly 13 weekly EGW notes are required`);
+    assert([13, 14].includes(lessonFolders.length), `${edition.id}: 13 or 14 weekly EGW notes are required`);
     const lessons = [];
     for (const lessonFolder of lessonFolders) {
       const lessonDir = path.join(editionDir, lessonFolder.name);
@@ -392,7 +392,7 @@ async function main() {
     const lessonFolders = (await readdir(editionDir, { withFileTypes: true }))
       .filter(entry => entry.isDirectory() && /^lesson-\d{2}$/.test(entry.name))
       .sort((a, b) => a.name.localeCompare(b.name));
-    assert(lessonFolders.length === 13, `${edition.id}: exactly 13 weekly InVerse lessons are required`);
+    assert([13, 14].includes(lessonFolders.length), `${edition.id}: 13 or 14 weekly InVerse lessons are required`);
     for (const lessonFolder of lessonFolders) {
       const lessonDir = path.join(editionDir, lessonFolder.name);
       const lesson = await json(path.join(lessonDir, 'lesson.json'));

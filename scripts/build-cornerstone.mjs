@@ -77,7 +77,7 @@ export async function buildCornerstone(sourceRoot,outputRoot) {
     assert(edition.id===folder.name && /^\d{4}-q[1-4]-cc$/.test(edition.id),'Invalid Cornerstone edition ID');
     assert(edition.programId==='cornerstone' && edition.locale==='id','Invalid Cornerstone program/locale');
     if(edition.publicationStatus!=='published') continue;
-    assert(edition.attribution && edition.rightsStatement && edition.lessons.length===13,'Incomplete Cornerstone edition');
+    assert(edition.attribution && edition.rightsStatement && [13,14].includes(edition.lessons.length),'Incomplete Cornerstone edition');
     for(const [key,label] of Object.entries(expectedSectionLabels)) assert(edition.sectionLabels?.[key]===label,`Cornerstone section label mismatch: ${key} must be “${label}”`);
     assert(typeof edition.cover==='string' && edition.cover.startsWith(`editions/${edition.id}/assets/`),'Cornerstone quarter cover must point to its published assets folder');
     await readFile(path.join(dir,'assets',path.basename(edition.cover)));
