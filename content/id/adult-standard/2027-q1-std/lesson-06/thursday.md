@@ -1,0 +1,13 @@
+Apakah tujuan dari kambing jantan bagi Tuhan dan kambing jantan (kambing jantan pelepas) bagi Azazel dalam upacara Hari Pendamaian? Bacalah Im. 16: 7–10, 15–22.
+
+Azazel adalah suatu pribadi, sebagaimana ditunjukkan oleh paralelisme antara "bagi TUHAN" dan "bagi Azazel" (Im. 16: 8). Nama itu kemungkinan besar berarti "allah yang kuat" dan di sini merujuk pada makhluk jahat. Dosa disingkirkan dari Bait Suci melalui darah kambing jantan milik Tuhan. Setelah pendamaian selesai, kambing jantan yang hidup itu membawa dosa kepada Azazel, ke padang gurun tempat ia secara simbolis tinggal. Melalui ritual penyingkiran ini, dosa dan kenajisan dikembalikan kepada pencetus dan penghasut utamanya, Azazel, sehingga ia bertanggung jawab atasnya. Meskipun Tuhan telah memikul tanggung jawab atas dosa-dosa umat-Nya melalui sistem pengorbanan, Ia bukanlah pencetus dosa, yang pada akhirnya harus disingkirkan dari hadirat-Nya.
+
+Apakah hubungan antara pengusiran Azazel dan pengalaman Iblis selama masa milenium? Juga, apakah hubungan antara penyucian yang mencakup segalanya pada Hari Pendamaian dan bumi yang baru? Bacalah Why. 20: 1–3, 9, 10, 12–15; dan Why. 21: 1–5.
+
+Hari Pendamaian menekankan beberapa aspek dari pekerjaan penyelamatan Allah melalui Kristus:
+
+1. Ini menunjuk pada aspek terakhir dari pekerjaan Kristus di Bait Suci surgawi. Untuk mendorong dan mempersiapkan kita menghadapi konflik akhir, nubuatan-nubuatan apokaliptik memberi tahu kita tentang momen yang tepat kapan pekerjaan penghakiman dan penyucian itu akan dimulai.
+
+2. Ini mengungkapkan pemusnahan dosa. Pekerjaan Kristus di Bait Suci surgawi mengumumkan bahwa Ia akan segera kembali (Ibr. 9: 28), bahwa Azazel yang sejati akan dinyatakan (ditinggalkan di padang gurun planet yang sunyi selama 1.000 tahun (Why. 20: 1–3)), bahwa dosa akan dibasmi, dan bahwa dunia kita akan diciptakan kembali (Why. 21: 1–5).
+
+3. Hubungan antara penghakiman dan penyucian selama Hari Pendamaian menunjukkan fakta bahwa Allah adalah hakim moral alam semesta. Setiap orang bertanggung jawab kepada-Nya. Bagi mereka yang tetap setia pada iman mereka, komitmen mereka kepada Kristus akan dibenarkan dalam penghakiman, dan catatan dosa-dosa mereka akan dihapuskan selamanya dari alam semesta. Karena penghakiman adalah sebuah peristiwa publik, maka Allah, melalui penghakiman tersebut, akan mengungkapkan kebenaran-Nya dalam menyucikan alam semesta dari dosa dan dari orang-orang berdosa yang tidak bertobat. (Lihat pelajaran 3 tentang "Anak Manusia dan Penghakiman Terakhir".)

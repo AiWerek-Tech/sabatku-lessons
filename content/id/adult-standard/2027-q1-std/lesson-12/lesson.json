@@ -1,0 +1,57 @@
+{
+  "id": "lesson-12",
+  "title": "KLIMAKS DARI PENGHARAPAN APOKALIPTIK: PENGHARAPAN YANG PENUH BAHAGIA",
+  "startDate": "2027-03-13",
+  "endDate": "2027-03-19",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "SABAT PETANG",
+      "date": "2027-03-13",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Pribadi yang akan Datang",
+      "date": "2027-03-14",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Kehadiran yang Mulia dan Bersifat Global",
+      "date": "2027-03-15",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Kehadiran yang Penuh Kuasa bagi Umat-Nya",
+      "date": "2027-03-16",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Kehadiran yang Penuh Kuasa Melawan Musuh-Musuh-Nya",
+      "date": "2027-03-17",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Kembali ke Eden",
+      "date": "2027-03-18",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pendalaman",
+      "date": "2027-03-19",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Suara di Tengah Kegelapan: Bagian 1",
+      "file": "inside-story.md"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "lesson-06",
+  "title": "HARI PENDAMAIAN ESKATOLOGIS",
+  "startDate": "2027-01-30",
+  "endDate": "2027-02-05",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "SABAT PETANG",
+      "date": "2027-01-30",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Bait Suci di Bumi dan di Surga",
+      "date": "2027-01-31",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Pelayanan Sehari-hari (Dan. 8: 11, 12; Rm. 8: 34; Ibr. 5: 1; Ibr. 7: 25)",
+      "date": "2027-02-01",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Hari Pendamaian: Bagian 1",
+      "date": "2027-02-02",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Hari Pendamaian: Bagian 2",
+      "date": "2027-02-03",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Makna Hari Pendamaian Eskatologis",
+      "date": "2027-02-04",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pendalaman",
+      "date": "2027-02-05",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Kami Belum Siap: Bagian 1",
+      "file": "inside-story.md"
+    }
+  ]
+}

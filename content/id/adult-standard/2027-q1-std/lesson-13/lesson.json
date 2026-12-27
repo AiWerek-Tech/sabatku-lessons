@@ -1,0 +1,57 @@
+{
+  "id": "lesson-13",
+  "title": "MEMPERSIAPKAN DIRI UNTUK PENYEMPURNAAN APOKALIPTIK",
+  "startDate": "2027-03-20",
+  "endDate": "2027-03-26",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "SABAT PETANG",
+      "date": "2027-03-20",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Sebuah Undangan",
+      "date": "2027-03-21",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Menjawab Undangan",
+      "date": "2027-03-22",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Selaras dengan Allah",
+      "date": "2027-03-23",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Bertumbuh dalam Kristus",
+      "date": "2027-03-24",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Berjalan Bersama Allah (Kej. 5: 18–24)",
+      "date": "2027-03-25",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pendalaman",
+      "date": "2027-03-26",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Suara di Tengah Kegelapan: Bagian 2",
+      "file": "inside-story.md"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "lesson-07",
+  "title": "MATIUS 24: KHOTBAH YESUS TENTANG NUBUATAN APOKALIPTIK",
+  "startDate": "2027-02-06",
+  "endDate": "2027-02-12",
+  "readings": [
+    {
+      "key": "sabbath",
+      "title": "SABAT PETANG",
+      "date": "2027-02-06",
+      "file": "sabbath.md"
+    },
+    {
+      "key": "sunday",
+      "title": "Yesus dan Masa Depan Umat-Nya (Mat. 24: 1–3)",
+      "date": "2027-02-07",
+      "file": "sunday.md"
+    },
+    {
+      "key": "monday",
+      "title": "Tanda-Tanda Kesudahan Dunia (Mat. 24: 4–14)",
+      "date": "2027-02-08",
+      "file": "monday.md"
+    },
+    {
+      "key": "tuesday",
+      "title": "Kejatuhan Yerusalem (Mat. 24: 1–20)",
+      "date": "2027-02-09",
+      "file": "tuesday.md"
+    },
+    {
+      "key": "wednesday",
+      "title": "Tanda Kedatangan Yesus: Bagian 1 (Mat. 24: 21–31)",
+      "date": "2027-02-10",
+      "file": "wednesday.md"
+    },
+    {
+      "key": "thursday",
+      "title": "Tanda Lain dari Kedatangan Kedua: Bagian 2 (Mat. 24: 29–31)",
+      "date": "2027-02-11",
+      "file": "thursday.md"
+    },
+    {
+      "key": "friday",
+      "title": "Pendalaman",
+      "date": "2027-02-12",
+      "file": "friday.md"
+    }
+  ],
+  "supplementaryReadings": [
+    {
+      "key": "inside-story",
+      "title": "Kami Belum Siap: Bagian 2",
+      "file": "inside-story.md"
+    }
+  ]
+}
