@@ -32,6 +32,7 @@ export async function buildSupplements(contentRoot) {
         const sourceDir = path.join(supplementRoot, quarter);
         const collection = await json(path.join(sourceDir, 'collection.json'));
         if (collection.publicationStatus !== 'published') continue;
+        const firstDocument = documents.length;
         const collectionSlug = collectionFolder === 'adult-supplements' ? [] : [collectionFolder.replace(/-supplements$/, '')];
         const publicRoot = ['supplements', locale, ...collectionSlug, quarter];
 
@@ -146,8 +147,14 @@ export async function buildSupplements(contentRoot) {
             quarterResources
           }
         });
+        // Include the actual payload checksums, even if editorial revision numbers are unchanged.
+        // Exclude the catalog timestamp so unrelated site builds do not trigger offline downloads.
+        const contentSha256 = createHash('sha256')
+          .update(JSON.stringify(documents.slice(firstDocument)))
+          .digest('hex');
         collections.push({
           id: collection.id,
+          contentSha256,
           title: collection.title,
           locale: collection.locale,
           quarter: collection.quarter,
